@@ -1,0 +1,11 @@
+John Doe
+Python Developer
+
+Skills:
+Python
+Flask
+MongoDB
+AWS
+
+Experience:
+3 years backend development
