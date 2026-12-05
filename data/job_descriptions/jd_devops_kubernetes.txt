@@ -1,0 +1,6 @@
+Senior DevOps Engineer
+Run our cloud infrastructure on AWS.
+Requirements:
+- 5+ years DevOps experience
+- Kubernetes, Terraform, AWS, CI/CD
+Nice to have: Prometheus, Grafana, Helm

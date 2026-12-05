@@ -1,0 +1,26 @@
+Gaurav Reddy
+Java Developer
+Email: gaurav.reddy@example.com | Phone: +91-90000-10034 | Location: Gurugram
+
+SUMMARY
+Java Developer with 6 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, JUnit, AWS, Redis
+
+EXPERIENCE
+Senior Java Developer | Sparrow Fintech | 2024 - Present
+- Developed Spring Boot microservices handling 1M transactions per day
+- Wrote JUnit and integration tests raising coverage to 26%
+Java Developer | Lumen Data | 2021 - 2024
+- Improved MySQL query performance by 55% with indexing and Hibernate tuning
+- Developed Spring Boot microservices handling 2M transactions per day
+Java Developer | Cedar Analytics | 2020 - 2021
+- Improved MySQL query performance by 25% with indexing and Hibernate tuning
+- Wrote JUnit and integration tests raising coverage to 59%
+
+EDUCATION
+B.Tech in Computer Science | Delhi Technological University | 2019
+
+PROJECTS
+- Developed Spring Boot microservices handling 2M transactions per day (personal project)

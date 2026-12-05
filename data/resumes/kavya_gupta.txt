@@ -1,0 +1,29 @@
+Kavya Gupta
+Frontend Engineer
+Email: kavya.gupta@example.com | Phone: +91-90000-10011 | Location: Bengaluru
+
+SUMMARY
+Frontend Engineer with 8 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
+
+SKILLS
+JavaScript, TypeScript, React, Redux, HTML, CSS, Next.js, Webpack, Storybook
+
+EXPERIENCE
+Senior Frontend Engineer | Orbitware | 2024 - Present
+- Built a React and TypeScript design system used by 6 product teams
+- Migrated a legacy jQuery app to React with Redux Toolkit
+Frontend Engineer | Helix Softworks | 2022 - 2024
+- Built a React and TypeScript design system used by 7 product teams
+- Improved Lighthouse performance score by 57% through code splitting
+Frontend Engineer | Quantix Systems | 2020 - 2022
+- Migrated a legacy jQuery app to React with Redux Toolkit
+- Improved Lighthouse performance score by 44% through code splitting
+Frontend Engineer | BluePeak Tech | 2018 - 2020
+- Shipped server-side rendering with Next.js for 2M monthly users
+- Migrated a legacy jQuery app to React with Redux Toolkit
+
+EDUCATION
+B.E. in Information Technology | VIT Vellore | 2017
+
+PROJECTS
+- Migrated a legacy jQuery app to React with Redux Toolkit (personal project)

@@ -1,0 +1,20 @@
+Amit Mehta
+DevOps Engineer
+Email: amit.mehta@example.com | Phone: +91-90000-10024 | Location: Pune
+
+SUMMARY
+DevOps Engineer with 1 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Grafana, Python, Prometheus
+
+EXPERIENCE
+DevOps Engineer | Cedar Analytics | 2025 - Present
+- Cut deployment time by 57% with Jenkins and GitHub Actions pipelines
+- Migrated 14 services to Kubernetes on AWS EKS using Helm and Terraform
+
+EDUCATION
+MCA | Manipal Institute of Technology | 2024
+
+PROJECTS
+- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform (personal project)

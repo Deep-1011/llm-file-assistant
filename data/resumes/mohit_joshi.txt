@@ -1,0 +1,20 @@
+Mohit Joshi
+Java Developer
+Email: mohit.joshi@example.com | Phone: +91-90000-10032 | Location: Hyderabad
+
+SUMMARY
+Java Developer with 3 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Docker, Kafka, JUnit
+
+EXPERIENCE
+Java Developer | Quantix Systems | 2023 - Present
+- Wrote JUnit and integration tests raising coverage to 29%
+- Introduced Kafka event streaming between 10 payment services
+
+EDUCATION
+MCA | IIIT Hyderabad | 2023
+
+PROJECTS
+- Introduced Kafka event streaming between 4 payment services (personal project)

@@ -1,0 +1,97 @@
+{
+  "jd_senior_python_backend.txt": {
+    "relevant": [
+      "aarav_sharma.txt",
+      "priya_kapoor.txt",
+      "rohan_kulkarni.txt",
+      "sneha_nair.txt",
+      "vikram_patel.txt",
+      "ananya_pillai.txt"
+    ],
+    "qualified": [
+      "sneha_nair.txt",
+      "vikram_patel.txt",
+      "ananya_pillai.txt"
+    ]
+  },
+  "jd_react_frontend.txt": {
+    "relevant": [
+      "karan_mehta.txt",
+      "meera_das.txt",
+      "arjun_iyer.txt",
+      "ishita_rao.txt",
+      "dev_malhotra.txt",
+      "kavya_gupta.txt"
+    ],
+    "qualified": [
+      "arjun_iyer.txt",
+      "ishita_rao.txt",
+      "dev_malhotra.txt",
+      "kavya_gupta.txt"
+    ]
+  },
+  "jd_ml_engineer_nlp.txt": {
+    "relevant": [
+      "rahul_bose.txt",
+      "nisha_verma.txt",
+      "aditya_joshi.txt",
+      "pooja_chopra.txt",
+      "siddharth_reddy.txt",
+      "riya_menon.txt"
+    ],
+    "qualified": [
+      "aditya_joshi.txt",
+      "pooja_chopra.txt",
+      "siddharth_reddy.txt",
+      "riya_menon.txt"
+    ]
+  },
+  "jd_data_engineer.txt": {
+    "relevant": [
+      "manish_sharma.txt",
+      "tanvi_kapoor.txt",
+      "nikhil_kulkarni.txt",
+      "shreya_nair.txt",
+      "varun_patel.txt",
+      "divya_pillai.txt"
+    ],
+    "qualified": [
+      "tanvi_kapoor.txt",
+      "nikhil_kulkarni.txt",
+      "shreya_nair.txt",
+      "varun_patel.txt",
+      "divya_pillai.txt"
+    ]
+  },
+  "jd_devops_kubernetes.txt": {
+    "relevant": [
+      "amit_mehta.txt",
+      "neha_das.txt",
+      "harsh_iyer.txt",
+      "simran_rao.txt",
+      "yash_malhotra.txt",
+      "aditi_gupta.txt"
+    ],
+    "qualified": [
+      "simran_rao.txt",
+      "yash_malhotra.txt",
+      "aditi_gupta.txt"
+    ]
+  },
+  "jd_java_microservices.txt": {
+    "relevant": [
+      "kunal_bose.txt",
+      "lavanya_verma.txt",
+      "mohit_joshi.txt",
+      "sakshi_chopra.txt",
+      "gaurav_reddy.txt",
+      "pallavi_menon.txt"
+    ],
+    "qualified": [
+      "mohit_joshi.txt",
+      "sakshi_chopra.txt",
+      "gaurav_reddy.txt",
+      "pallavi_menon.txt"
+    ]
+  }
+}

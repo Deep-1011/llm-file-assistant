@@ -1,0 +1,26 @@
+Ananya Pillai
+Backend Engineer
+Email: ananya.pillai@example.com | Phone: +91-90000-10005 | Location: Hyderabad
+
+SUMMARY
+Backend Engineer with 8 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
+
+SKILLS
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, pytest, Kafka, Celery
+
+EXPERIENCE
+Senior Backend Engineer | Nimbus Labs | 2024 - Present
+- Built asynchronous job pipelines with Celery and RabbitMQ
+- Owned CI/CD with GitHub Actions and Docker for 10 microservices
+Backend Engineer | BluePeak Tech | 2021 - 2024
+- Cut p95 latency by 55% by adding Redis caching and query optimisation
+- Built asynchronous job pipelines with Celery and RabbitMQ
+Backend Engineer | Quantix Systems | 2018 - 2021
+- Cut p95 latency by 15% by adding Redis caching and query optimisation
+- Built asynchronous job pipelines with Celery and RabbitMQ
+
+EDUCATION
+B.E. in Information Technology | National Institute of Technology, Trichy | 2017
+
+PROJECTS
+- Cut p95 latency by 30% by adding Redis caching and query optimisation (personal project)

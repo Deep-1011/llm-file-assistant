@@ -1,0 +1,6 @@
+Frontend Engineer (React)
+Build delightful web experiences for millions of users.
+Requirements:
+- 3+ years React experience
+- TypeScript, Redux, modern CSS
+Nice to have: Next.js, Jest, design systems

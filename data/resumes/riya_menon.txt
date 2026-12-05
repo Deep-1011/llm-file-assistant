@@ -1,0 +1,26 @@
+Riya Menon
+Machine Learning Engineer
+Email: riya.menon@example.com | Phone: +91-90000-10017 | Location: Gurugram
+
+SUMMARY
+Machine Learning Engineer with 8 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, Hugging Face, Docker, LangChain
+
+EXPERIENCE
+Senior Machine Learning Engineer | Orbitware | 2023 - Present
+- Trained and deployed NLP models with PyTorch and Hugging Face for 7M documents
+- Improved fraud model recall by 58% using gradient boosting and feature engineering
+Machine Learning Engineer | Cedar Analytics | 2020 - 2023
+- Set up MLflow experiment tracking and model registry for 8 data scientists
+- Trained and deployed NLP models with PyTorch and Hugging Face for 2M documents
+Machine Learning Engineer | Lumen Data | 2018 - 2020
+- Improved fraud model recall by 50% using gradient boosting and feature engineering
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+
+EDUCATION
+MCA | VIT Vellore | 2018
+
+PROJECTS
+- Set up MLflow experiment tracking and model registry for 4 data scientists (personal project)

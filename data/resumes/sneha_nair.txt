@@ -1,0 +1,23 @@
+Sneha Nair
+Backend Engineer
+Email: sneha.nair@example.com | Phone: +91-90000-10003 | Location: Pune
+
+SUMMARY
+Backend Engineer with 5 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
+
+SKILLS
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, GraphQL, Kafka, Kubernetes
+
+EXPERIENCE
+Senior Backend Engineer | Quantix Systems | 2023 - Present
+- Cut p95 latency by 28% by adding Redis caching and query optimisation
+- Owned CI/CD with GitHub Actions and Docker for 13 microservices
+Backend Engineer | Helix Softworks | 2021 - 2023
+- Cut p95 latency by 39% by adding Redis caching and query optimisation
+- Designed REST APIs serving 9M requests/day with FastAPI and PostgreSQL
+
+EDUCATION
+B.Tech in Computer Science | BITS Pilani | 2021
+
+PROJECTS
+- Built asynchronous job pipelines with Celery and RabbitMQ (personal project)

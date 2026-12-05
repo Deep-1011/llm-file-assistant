@@ -1,0 +1,23 @@
+Dev Malhotra
+Frontend Engineer
+Email: dev.malhotra@example.com | Phone: +91-90000-10010 | Location: Bengaluru
+
+SUMMARY
+Frontend Engineer with 6 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
+
+SKILLS
+JavaScript, TypeScript, React, Redux, HTML, CSS, GraphQL, Storybook, Jest
+
+EXPERIENCE
+Senior Frontend Engineer | Lumen Data | 2023 - Present
+- Built a React and TypeScript design system used by 9 product teams
+- Shipped server-side rendering with Next.js for 5M monthly users
+Frontend Engineer | Helix Softworks | 2020 - 2023
+- Improved Lighthouse performance score by 28% through code splitting
+- Built a React and TypeScript design system used by 14 product teams
+
+EDUCATION
+MCA | Delhi Technological University | 2020
+
+PROJECTS
+- Improved Lighthouse performance score by 30% through code splitting (personal project)

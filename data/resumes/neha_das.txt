@@ -1,0 +1,20 @@
+Neha Das
+DevOps Engineer
+Email: neha.das@example.com | Phone: +91-90000-10025 | Location: Mumbai
+
+SUMMARY
+DevOps Engineer with 2 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Grafana, Ansible, Prometheus
+
+EXPERIENCE
+DevOps Engineer | Orbitware | 2024 - Present
+- Built Prometheus and Grafana monitoring with on-call alerting
+- Automated server provisioning with Ansible across 400 Linux hosts
+
+EDUCATION
+M.Tech in Computer Science | BITS Pilani | 2024
+
+PROJECTS
+- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform (personal project)

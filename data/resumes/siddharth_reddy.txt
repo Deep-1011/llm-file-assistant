@@ -1,0 +1,23 @@
+Siddharth Reddy
+Machine Learning Engineer
+Email: siddharth.reddy@example.com | Phone: +91-90000-10016 | Location: Hyderabad
+
+SUMMARY
+Machine Learning Engineer with 6 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, AWS SageMaker, LangChain, Hugging Face
+
+EXPERIENCE
+Senior Machine Learning Engineer | Sparrow Fintech | 2023 - Present
+- Improved fraud model recall by 37% using gradient boosting and feature engineering
+- Trained and deployed NLP models with PyTorch and Hugging Face for 9M documents
+Machine Learning Engineer | Kite Commerce | 2020 - 2023
+- Trained and deployed NLP models with PyTorch and Hugging Face for 5M documents
+- Set up MLflow experiment tracking and model registry for 4 data scientists
+
+EDUCATION
+M.Tech in Computer Science | Delhi Technological University | 2019
+
+PROJECTS
+- Trained and deployed NLP models with PyTorch and Hugging Face for 2M documents (personal project)

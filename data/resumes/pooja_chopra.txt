@@ -1,0 +1,26 @@
+Pooja Chopra
+Machine Learning Engineer
+Email: pooja.chopra@example.com | Phone: +91-90000-10015 | Location: Hyderabad
+
+SUMMARY
+Machine Learning Engineer with 5 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, MLflow, TensorFlow, LLMs
+
+EXPERIENCE
+Senior Machine Learning Engineer | BluePeak Tech | 2024 - Present
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+- Improved fraud model recall by 41% using gradient boosting and feature engineering
+Machine Learning Engineer | Orbitware | 2022 - 2024
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+- Trained and deployed NLP models with PyTorch and Hugging Face for 6M documents
+Machine Learning Engineer | Vertex Cloud | 2021 - 2022
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+- Improved fraud model recall by 29% using gradient boosting and feature engineering
+
+EDUCATION
+B.E. in Information Technology | Pune Institute of Computer Technology | 2020
+
+PROJECTS
+- Trained and deployed NLP models with PyTorch and Hugging Face for 2M documents (personal project)

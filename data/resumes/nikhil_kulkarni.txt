@@ -1,0 +1,20 @@
+Nikhil Kulkarni
+Data Engineer
+Email: nikhil.kulkarni@example.com | Phone: +91-90000-10020 | Location: Pune
+
+SUMMARY
+Data Engineer with 3 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, AWS, Hadoop, Snowflake
+
+EXPERIENCE
+Data Engineer | Lumen Data | 2023 - Present
+- Streamed clickstream events through Kafka into BigQuery
+- Orchestrated 15 Airflow DAGs feeding a Snowflake warehouse
+
+EDUCATION
+MCA | Delhi Technological University | 2023
+
+PROJECTS
+- Built Spark ETL pipelines processing 2 TB of data daily (personal project)

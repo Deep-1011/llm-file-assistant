@@ -1,0 +1,20 @@
+Aarav Sharma
+Backend Engineer
+Email: aarav.sharma@example.com | Phone: +91-90000-10000 | Location: Bengaluru
+
+SUMMARY
+Backend Engineer with 1 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
+
+SKILLS
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, Kubernetes, Celery, pytest
+
+EXPERIENCE
+Backend Engineer | Lumen Data | 2025 - Present
+- Cut p95 latency by 21% by adding Redis caching and query optimisation
+- Designed REST APIs serving 9M requests/day with FastAPI and PostgreSQL
+
+EDUCATION
+B.Tech in Computer Science | Pune Institute of Computer Technology | 2025
+
+PROJECTS
+- Cut p95 latency by 30% by adding Redis caching and query optimisation (personal project)

@@ -1,0 +1,26 @@
+Pallavi Menon
+Java Developer
+Email: pallavi.menon@example.com | Phone: +91-90000-10035 | Location: Gurugram
+
+SUMMARY
+Java Developer with 8 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, AWS, Kubernetes, Redis
+
+EXPERIENCE
+Senior Java Developer | Orbitware | 2024 - Present
+- Wrote JUnit and integration tests raising coverage to 57%
+- Improved MySQL query performance by 41% with indexing and Hibernate tuning
+Java Developer | Cedar Analytics | 2021 - 2024
+- Wrote JUnit and integration tests raising coverage to 18%
+- Improved MySQL query performance by 50% with indexing and Hibernate tuning
+Java Developer | Cedar Analytics | 2018 - 2021
+- Wrote JUnit and integration tests raising coverage to 55%
+- Developed Spring Boot microservices handling 4M transactions per day
+
+EDUCATION
+B.Sc in Statistics | National Institute of Technology, Trichy | 2018
+
+PROJECTS
+- Introduced Kafka event streaming between 4 payment services (personal project)

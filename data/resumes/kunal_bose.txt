@@ -1,0 +1,20 @@
+Kunal Bose
+Java Developer
+Email: kunal.bose@example.com | Phone: +91-90000-10030 | Location: Gurugram
+
+SUMMARY
+Java Developer with 1 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, JUnit, Kubernetes, Kafka
+
+EXPERIENCE
+Java Developer | Lumen Data | 2025 - Present
+- Introduced Kafka event streaming between 6 payment services
+- Developed Spring Boot microservices handling 2M transactions per day
+
+EDUCATION
+B.Sc in Statistics | Delhi Technological University | 2025
+
+PROJECTS
+- Wrote JUnit and integration tests raising coverage to 30% (personal project)

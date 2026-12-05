@@ -1,0 +1,23 @@
+Rohan Kulkarni
+Backend Engineer
+Email: rohan.kulkarni@example.com | Phone: +91-90000-10002 | Location: Bengaluru
+
+SUMMARY
+Backend Engineer with 3 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
+
+SKILLS
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, Celery, Kubernetes, GraphQL
+
+EXPERIENCE
+Backend Engineer | Lumen Data | 2024 - Present
+- Built asynchronous job pipelines with Celery and RabbitMQ
+- Cut p95 latency by 49% by adding Redis caching and query optimisation
+Backend Engineer | Orbitware | 2023 - 2024
+- Built asynchronous job pipelines with Celery and RabbitMQ
+- Owned CI/CD with GitHub Actions and Docker for 13 microservices
+
+EDUCATION
+B.E. in Information Technology | BITS Pilani | 2022
+
+PROJECTS
+- Designed REST APIs serving 2M requests/day with FastAPI and PostgreSQL (personal project)

@@ -1,0 +1,6 @@
+Java Backend Developer
+Build payment microservices.
+Requirements:
+- 3+ years Java experience
+- Spring Boot, Microservices, MySQL, REST APIs
+Nice to have: Kafka, Docker, Kubernetes

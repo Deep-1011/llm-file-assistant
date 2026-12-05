@@ -1,0 +1,6 @@
+Machine Learning Engineer, NLP
+Work on NLP and LLM-powered products.
+Requirements:
+- 3+ years Machine Learning experience
+- Python, PyTorch, NLP, Hugging Face
+Nice to have: LangChain, MLflow, vector databases

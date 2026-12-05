@@ -1,0 +1,7 @@
+Senior Backend Engineer (Python)
+We are hiring a senior backend engineer to build high-throughput APIs.
+Requirements:
+- 5+ years Python experience
+- Strong with FastAPI or Django and PostgreSQL
+- Experience with Redis, Docker and REST API design
+Nice to have: Celery, Kafka, AWS

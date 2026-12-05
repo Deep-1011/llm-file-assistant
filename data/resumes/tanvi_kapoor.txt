@@ -1,0 +1,20 @@
+Tanvi Kapoor
+Data Engineer
+Email: tanvi.kapoor@example.com | Phone: +91-90000-10019 | Location: Chennai
+
+SUMMARY
+Data Engineer with 2 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, dbt, BigQuery, Hadoop
+
+EXPERIENCE
+Data Engineer | Nimbus Labs | 2024 - Present
+- Orchestrated 15 Airflow DAGs feeding a Snowflake warehouse
+- Reduced pipeline cost by 24% by moving batch jobs to incremental dbt models
+
+EDUCATION
+MCA | BITS Pilani | 2024
+
+PROJECTS
+- Built Spark ETL pipelines processing 2 TB of data daily (personal project)

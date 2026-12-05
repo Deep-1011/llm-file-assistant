@@ -1,0 +1,23 @@
+Simran Rao
+DevOps Engineer
+Email: simran.rao@example.com | Phone: +91-90000-10027 | Location: Hyderabad
+
+SUMMARY
+DevOps Engineer with 5 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Jenkins, Grafana, Ansible
+
+EXPERIENCE
+Senior DevOps Engineer | Orbitware | 2023 - Present
+- Automated server provisioning with Ansible across 500 Linux hosts
+- Cut deployment time by 32% with Jenkins and GitHub Actions pipelines
+DevOps Engineer | Helix Softworks | 2021 - 2023
+- Automated server provisioning with Ansible across 100 Linux hosts
+- Cut deployment time by 46% with Jenkins and GitHub Actions pipelines
+
+EDUCATION
+M.Tech in Computer Science | Manipal Institute of Technology | 2020
+
+PROJECTS
+- Built Prometheus and Grafana monitoring with on-call alerting (personal project)

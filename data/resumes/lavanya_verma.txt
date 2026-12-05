@@ -1,0 +1,20 @@
+Lavanya Verma
+Java Developer
+Email: lavanya.verma@example.com | Phone: +91-90000-10031 | Location: Pune
+
+SUMMARY
+Java Developer with 2 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, AWS, Redis, JUnit
+
+EXPERIENCE
+Java Developer | Quantix Systems | 2024 - Present
+- Developed Spring Boot microservices handling 2M transactions per day
+- Improved MySQL query performance by 31% with indexing and Hibernate tuning
+
+EDUCATION
+B.E. in Information Technology | Manipal Institute of Technology | 2024
+
+PROJECTS
+- Developed Spring Boot microservices handling 2M transactions per day (personal project)

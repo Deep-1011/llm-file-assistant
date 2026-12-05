@@ -1,0 +1,23 @@
+Shreya Nair
+Data Engineer
+Email: shreya.nair@example.com | Phone: +91-90000-10021 | Location: Mumbai
+
+SUMMARY
+Data Engineer with 5 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, BigQuery, Snowflake, Kafka
+
+EXPERIENCE
+Senior Data Engineer | Sparrow Fintech | 2023 - Present
+- Orchestrated 12 Airflow DAGs feeding a Snowflake warehouse
+- Streamed clickstream events through Kafka into BigQuery
+Data Engineer | Sparrow Fintech | 2021 - 2023
+- Streamed clickstream events through Kafka into BigQuery
+- Built Spark ETL pipelines processing 4 TB of data daily
+
+EDUCATION
+B.E. in Information Technology | VIT Vellore | 2020
+
+PROJECTS
+- Streamed clickstream events through Kafka into BigQuery (personal project)

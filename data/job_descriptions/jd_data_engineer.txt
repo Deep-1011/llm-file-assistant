@@ -1,0 +1,6 @@
+Data Engineer
+Own our batch and streaming data platform.
+Requirements:
+- 2+ years data engineering experience
+- Apache Spark, Airflow, SQL, ETL
+Nice to have: Kafka, Snowflake, dbt

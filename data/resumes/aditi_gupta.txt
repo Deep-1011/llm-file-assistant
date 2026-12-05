@@ -1,0 +1,29 @@
+Aditi Gupta
+DevOps Engineer
+Email: aditi.gupta@example.com | Phone: +91-90000-10029 | Location: Chennai
+
+SUMMARY
+DevOps Engineer with 8 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Python, Grafana, Ansible
+
+EXPERIENCE
+Senior DevOps Engineer | Quantix Systems | 2024 - Present
+- Cut deployment time by 45% with Jenkins and GitHub Actions pipelines
+- Migrated 7 services to Kubernetes on AWS EKS using Helm and Terraform
+DevOps Engineer | BluePeak Tech | 2022 - 2024
+- Built Prometheus and Grafana monitoring with on-call alerting
+- Migrated 11 services to Kubernetes on AWS EKS using Helm and Terraform
+DevOps Engineer | Vertex Cloud | 2019 - 2022
+- Migrated 14 services to Kubernetes on AWS EKS using Helm and Terraform
+- Automated server provisioning with Ansible across 300 Linux hosts
+DevOps Engineer | Nimbus Labs | 2018 - 2019
+- Migrated 10 services to Kubernetes on AWS EKS using Helm and Terraform
+- Built Prometheus and Grafana monitoring with on-call alerting
+
+EDUCATION
+B.Tech in Computer Science | BITS Pilani | 2017
+
+PROJECTS
+- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform (personal project)

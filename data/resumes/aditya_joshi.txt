@@ -1,0 +1,20 @@
+Aditya Joshi
+Machine Learning Engineer
+Email: aditya.joshi@example.com | Phone: +91-90000-10014 | Location: Chennai
+
+SUMMARY
+Machine Learning Engineer with 3 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, AWS SageMaker, MLflow, LangChain
+
+EXPERIENCE
+Machine Learning Engineer | Helix Softworks | 2023 - Present
+- Set up MLflow experiment tracking and model registry for 4 data scientists
+- Improved fraud model recall by 49% using gradient boosting and feature engineering
+
+EDUCATION
+B.E. in Information Technology | National Institute of Technology, Trichy | 2023
+
+PROJECTS
+- Improved fraud model recall by 30% using gradient boosting and feature engineering (personal project)

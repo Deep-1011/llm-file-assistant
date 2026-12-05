@@ -1,0 +1,20 @@
+Priya Kapoor
+Backend Engineer
+Email: priya.kapoor@example.com | Phone: +91-90000-10001 | Location: Hyderabad
+
+SUMMARY
+Backend Engineer with 2 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
+
+SKILLS
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, pytest, Kubernetes, Celery
+
+EXPERIENCE
+Backend Engineer | Lumen Data | 2024 - Present
+- Owned CI/CD with GitHub Actions and Docker for 7 microservices
+- Designed REST APIs serving 1M requests/day with FastAPI and PostgreSQL
+
+EDUCATION
+B.E. in Information Technology | Pune Institute of Computer Technology | 2023
+
+PROJECTS
+- Built asynchronous job pipelines with Celery and RabbitMQ (personal project)

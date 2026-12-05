@@ -1,0 +1,20 @@
+Meera Das
+Frontend Engineer
+Email: meera.das@example.com | Phone: +91-90000-10007 | Location: Gurugram
+
+SUMMARY
+Frontend Engineer with 2 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
+
+SKILLS
+JavaScript, TypeScript, React, Redux, HTML, CSS, Storybook, Tailwind CSS, GraphQL
+
+EXPERIENCE
+Frontend Engineer | Nimbus Labs | 2024 - Present
+- Shipped server-side rendering with Next.js for 8M monthly users
+- Migrated a legacy jQuery app to React with Redux Toolkit
+
+EDUCATION
+B.E. in Information Technology | National Institute of Technology, Trichy | 2024
+
+PROJECTS
+- Built a React and TypeScript design system used by 4 product teams (personal project)

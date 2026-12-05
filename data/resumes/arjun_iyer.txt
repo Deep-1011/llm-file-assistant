@@ -1,0 +1,23 @@
+Arjun Iyer
+Frontend Engineer
+Email: arjun.iyer@example.com | Phone: +91-90000-10008 | Location: Chennai
+
+SUMMARY
+Frontend Engineer with 3 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
+
+SKILLS
+JavaScript, TypeScript, React, Redux, HTML, CSS, Storybook, Next.js, Jest
+
+EXPERIENCE
+Frontend Engineer | Orbitware | 2024 - Present
+- Built a React and TypeScript design system used by 6 product teams
+- Improved Lighthouse performance score by 57% through code splitting
+Frontend Engineer | Lumen Data | 2023 - 2024
+- Shipped server-side rendering with Next.js for 8M monthly users
+- Built a React and TypeScript design system used by 13 product teams
+
+EDUCATION
+B.Sc in Statistics | Delhi Technological University | 2022
+
+PROJECTS
+- Built a React and TypeScript design system used by 4 product teams (personal project)

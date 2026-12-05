@@ -1,0 +1,20 @@
+Manish Sharma
+Data Engineer
+Email: manish.sharma@example.com | Phone: +91-90000-10018 | Location: Mumbai
+
+SUMMARY
+Data Engineer with 1 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, BigQuery, Kafka, dbt
+
+EXPERIENCE
+Data Engineer | Sparrow Fintech | 2025 - Present
+- Orchestrated 10 Airflow DAGs feeding a Snowflake warehouse
+- Streamed clickstream events through Kafka into BigQuery
+
+EDUCATION
+B.E. in Information Technology | IIIT Hyderabad | 2024
+
+PROJECTS
+- Built Spark ETL pipelines processing 2 TB of data daily (personal project)

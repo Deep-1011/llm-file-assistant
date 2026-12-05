@@ -1,0 +1,23 @@
+Sakshi Chopra
+Java Developer
+Email: sakshi.chopra@example.com | Phone: +91-90000-10033 | Location: Chennai
+
+SUMMARY
+Java Developer with 5 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, JUnit, Kafka, Docker
+
+EXPERIENCE
+Senior Java Developer | Kite Commerce | 2024 - Present
+- Improved MySQL query performance by 18% with indexing and Hibernate tuning
+- Developed Spring Boot microservices handling 5M transactions per day
+Java Developer | Sparrow Fintech | 2021 - 2024
+- Wrote JUnit and integration tests raising coverage to 59%
+- Developed Spring Boot microservices handling 7M transactions per day
+
+EDUCATION
+B.Tech in Computer Science | Manipal Institute of Technology | 2020
+
+PROJECTS
+- Developed Spring Boot microservices handling 2M transactions per day (personal project)
