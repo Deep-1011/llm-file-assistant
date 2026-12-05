@@ -1,69 +1,82 @@
-# Agentic Profile Matching
+# MCP Integration
 
-Milestone 3 of the Backend AI track. A LangGraph agent that understands a job description, searches resumes with the
-Milestone 2 RAG pipeline, ranks candidates, writes a report, and then keeps talking with the recruiter. The recruiter
-can refine requirements, compare candidates, ask why someone ranked higher, get interview questions, and run a
-three-round screening.
+Milestone 4 of the Backend AI track. The file system tools from Milestone 1 now run as a **Model Context Protocol server**,
+and the LangGraph matching agent from Milestone 3 talks to it through an MCP client instead of calling the file tools directly.
+A second MCP server (SQLite candidate database) covers the multi-MCP bonus.
 
-This branch builds on `rag-profile-matching`: `fs_tools.py` (Milestone 1), `resume_rag.py` and `job_matcher.py` (Milestone 2) are reused as tools.
+This branch builds on `agentic-profile-matching`.
 
 ## Setup
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env                 # optional GROQ_API_KEY for LLM-written answers
-python scripts/generate_dataset.py   # 102 resumes, 6 job descriptions (already committed)
-python resume_rag.py --reset         # build the vector index
-python chat.py                       # chat, or: python chat.py data/job_descriptions/jd_react_frontend.txt
-pytest -q                            # 14 tests, including 7 conversation flows
+cp .env.example .env              # optional GROQ_API_KEY
+python resume_rag.py --reset      # index resumes, reading them through the MCP server (batch_process)
+python chat.py                    # the agent starts both MCP servers itself
+pytest -q                         # 28 tests
 ```
 
-Everything works without an API key: intent detection, comparisons, questions and decisions fall back to rules.
-With `GROQ_API_KEY`, the agent uses the LLM to refine requirement extraction, write comparisons and assessments, generate interview questions, and classify messages the rules don't recognise.
+Run a server on its own: `python filesystem_mcp_server.py` (stdio). To use it from any MCP client such as Claude Desktop:
 
-## Part A: Agent architecture (`matching_agent.py`)
-
-```
-START → parse_jd → extract_requirements → search_resumes → rank_candidates → generate_report → human_feedback ⟲ → END
+```json
+{ "mcpServers": { "resume-files": { "command": "python", "args": ["/path/to/filesystem_mcp_server.py"] } } }
 ```
 
-`human_feedback` pauses the graph with LangGraph's `interrupt()`. Each user message resumes it, and the message is classified
-into a route: refine (back to `extract_requirements`), new search (back to `parse_jd`), `compare`, `explain`, `questions`,
-`screen`, `details`, `help`, or exit. Conversation state is kept per thread by an `InMemorySaver` checkpointer.
-See [docs/state_machine.md](docs/state_machine.md) for the full diagram and the state fields.
+## Part A: `filesystem_mcp_server.py`
 
-**State:** conversation history, the current query, requirements (must-have vs nice-to-have, minimum years, hard filters),
-the ranked shortlist with reasoning, the previous ranking, ranking changes, the latest report, and screening results.
+Built on the official MCP Python SDK. It speaks JSON-RPC 2.0 over stdio, and `tests/test_mcp_server.py::test_raw_json_rpc_2_0` checks the protocol with raw JSON messages.
 
-**Tools** (`agent_tools.py`):
+**Tools**
 
-| Tool | Source |
+| Tool | What it does |
 |---|---|
-| `read_file`, `list_files`, `search_in_file`, `write_file` | Milestone 1 |
-| `rag_search` | Milestone 2 hybrid search |
-| `extract_requirements(jd)` | Must-have vs nice-to-have skills and minimum years |
-| `compare_candidates(candidates)` | Head-to-head table and recommendation |
-| `generate_interview_questions(candidate)` | Questions on their skills, a claim from their resume, and their gaps |
-| `deep_analysis`, `hire_decision` | Screening rounds 2 and 3 |
+| `read_file(path)` | Text and metadata for .txt, .pdf, .docx, .md, .json (Milestone 1) |
+| `list_files(directory, extension)` | Files with size and modified date (Milestone 1) |
+| `search_in_file(path, keyword)` | Case-insensitive matches with context (Milestone 1) |
+| `write_file(path, content)` | Write inside an allowed root (Milestone 1) |
+| `watch_directory(directory, timeout_seconds, since)` | **New.** Waits for new, changed or removed resumes and returns as soon as something changes. Pass the returned `cursor` as `since` to keep watching without gaps |
+| `batch_process(paths \| directory, operation, keyword)` | **New.** Read, search or inspect many files in parallel. One bad file doesn't stop the batch, and each result has its own status |
 
-## Part B: Interactive features
+**Resources** (discovered with `resources/list` and `resources/templates/list`): `config://filesystem`, `resumes://index`,
+`resume://{filename}`, `server://capabilities`.
 
-- **Natural language:** "Find me candidates with React and 3+ years experience", "Compare the top 3 matches side by side", "Why did Aarav rank higher than Priya?"
-- **Iterative refinement:** "also require Kafka", "make it 7+ years", "drop Redis", "nice to have AWS". Skills you add become hard filters. The agent re-ranks and lists what changed, for example "Kavya Gupta dropped out (missing Kafka)" or "Vikram Patel dropped out (only 6 years against 7+)".
+**Error handling.** Failed tools return `isError: true` with a JSON body `{code, status, message}`:
 
-## Part C: Advanced capabilities
+| Code | Status | When |
+|---|---|---|
+| `INVALID_ARGUMENT` | 400 | Bad or missing arguments |
+| `ACCESS_DENIED` | 403 | Path outside the configured roots (absolute paths, `..`, symlinks) |
+| `NOT_FOUND` | 404 | Missing file or folder |
+| `TOO_LARGE` | 413 | Over `max_file_size_mb` |
+| `UNSUPPORTED_TYPE` | 415 | Extension not allowed |
+| `IO_ERROR` | 500 | Read or write failed |
 
-- **Multi-round screening** ("screen them"): round 1 takes the top 10 of all 102 resumes, round 2 analyses each in depth (strengths, gaps, quantified achievements), and round 3 gives HIRE / BORDERLINE / NO HIRE.
-- **Explainability:** "details on #2" shows strengths, gaps and a decision. Borderline candidates get improvement suggestions, such as verifying a missing skill in a technical round. Reports are saved to `reports/`.
+Protocol-level errors such as unknown methods and invalid params use the standard JSON-RPC codes (-32601, -32602).
 
-## Test scenarios
+**Configuration.** `mcp_config.json` sets the allowed roots, extensions, size limit, batch workers and limits, and watch polling.
+The `MCP_CONFIG` and `MCP_FS_ROOTS` environment variables override it.
 
-`tests/test_agent.py` runs 7 conversation flows: natural-language search, comparing the top 3, explaining a ranking,
-refining and re-ranking, interview questions with details, multi-round screening, and switching searches then exiting.
-[docs/conversation_flows.md](docs/conversation_flows.md) has 5 full recorded transcripts.
+## Part B: Agent refactoring
+
+- `agent_tools.py` no longer imports `fs_tools`. Resume reads, report writes, directory watching and batch reads all go through `MCPHub` (`mcp_client.py`), which starts the servers listed in `mcp_servers.json` and keeps one stdio session per server.
+- `matching_agent.py` keeps the same graph and conversation features as Milestone 3. All 7 earlier conversation flows still pass through MCP.
+- New with MCP: "any new resumes?" calls `watch_directory` and `batch_process`, indexes what arrived, and tells you who joined the shortlist.
+
+## Bonus: multi-MCP
+
+`candidate_db_mcp_server.py` is a SQLite MCP server with `save_shortlist`, `record_decision`, `get_candidate_history`,
+`list_searches`, and resources `db://schema` and `db://stats`. The agent saves every shortlist and screening decision there, and
+"details on X" shows that candidate's earlier decisions.
+
+## Diagrams and tests
+
+- [docs/mcp_architecture.md](docs/mcp_architecture.md): component diagram, agent ↔ MCP sequence diagram, and the LangGraph state machine
+- [tests/scenarios.md](tests/scenarios.md): the 12 test scenarios
+- [docs/conversation_flows.md](docs/conversation_flows.md): recorded conversations from Milestone 3
 
 ## Demo video
 
-Record a 5 to 6 minute walkthrough. Suggested flow: start `chat.py` with the Python JD, compare the top 3, ask why #1 beat #5,
-add Kafka, raise the years, run the screening, and open `docs/state_machine.md` to show the graph.
+Record a 5 to 6 minute walkthrough. Suggested flow: run `python filesystem_mcp_server.py` with an MCP inspector, or run
+`pytest tests/test_mcp_server.py -v`, to show the tools and errors. Then run `chat.py` with a JD, drop a new resume into
+`data/resumes`, ask "any new resumes?", run "screen them", and show the decisions with `get_candidate_history`.

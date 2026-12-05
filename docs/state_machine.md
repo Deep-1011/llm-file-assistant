@@ -1,6 +1,6 @@
 # Agent state machine
 
-Generated from the compiled LangGraph with `python matching_agent.py`. Solid arrows are fixed edges. Dotted arrows are the routes `human_feedback` can take after each user message.
+Generated from the compiled LangGraph with `python matching_agent.py`.
 
 ```mermaid
 ---
@@ -22,6 +22,7 @@ graph TD;
 	screen(screen)
 	details(details)
 	help(help)
+	refresh(refresh)
 	__end__([<p>__end__</p>]):::last
 	__start__ --> parse_jd;
 	compare --> human_feedback;
@@ -38,10 +39,12 @@ graph TD;
 	human_feedback -.-> help;
 	human_feedback -.-> parse_jd;
 	human_feedback -.-> questions;
+	human_feedback -.-> refresh;
 	human_feedback -.-> screen;
 	parse_jd --> extract_requirements;
 	questions --> human_feedback;
 	rank_candidates --> generate_report;
+	refresh --> human_feedback;
 	screen --> human_feedback;
 	search_resumes --> rank_candidates;
 	classDef default fill:#f2f0ff,line-height:1.2
@@ -49,7 +52,6 @@ graph TD;
 	classDef last fill:#bfb6fc
 
 ```
-
 ## State
 
 | Field | Purpose |
@@ -63,3 +65,4 @@ graph TD;
 | `report` | Latest markdown report (also saved to `reports/latest_report.md`) |
 | `screening` | Results of the three screening rounds |
 | `intent` | The parsed user message that decides the next node |
+| `watch_cursor` | Folder snapshot from `watch_directory`, so "any new resumes?" only finds files added since |

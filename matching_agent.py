@@ -33,6 +33,7 @@ class AgentState(TypedDict, total=False):
     response: str                             # what the agent says back this turn
     intent: dict                              # parsed user feedback
     screening: dict                           # multi-round screening results
+    watch_cursor: str                         # filesystem MCP watch_directory cursor
 
 
 SHORTLIST_SIZE = 10
@@ -42,7 +43,11 @@ MIN_SCORE = 40  # weaker matches are left off the shortlist
 # ------------------------------------------------------------------ nodes: main pipeline
 def parse_jd(state: AgentState) -> dict:
     query = state["query"].strip()
-    return {"messages": [{"role": "user", "content": query}], "previous_ranking": [], "screening": {}}
+    update = {"messages": [{"role": "user", "content": query}], "previous_ranking": [], "screening": {}}
+    if not state.get("watch_cursor"):
+        # Remember the folder state now, so "any new resumes?" later finds only files added after this point.
+        update["watch_cursor"] = tools.check_new_resumes(timeout_seconds=0)["cursor"]
+    return update
 
 
 def extract_requirements(state: AgentState) -> dict:
@@ -84,6 +89,7 @@ def generate_report(state: AgentState) -> dict:
         lines += ["", "**What changed:**"] + [f"- {x}" for x in state["ranking_changes"]]
     report = "\n".join(lines)
     tools.save_report(report)
+    tools.save_shortlist(state["query"], req, cands)
     return {"report": report, "response": report, "messages": [{"role": "assistant", "content": report}]}
 
 
@@ -95,6 +101,7 @@ def human_feedback(state: AgentState) -> Command:
     route = {
         "exit": END, "refine": "extract_requirements", "new_search": "parse_jd", "compare": "compare",
         "explain": "explain", "questions": "questions", "screen": "screen", "details": "details", "help": "help",
+        "refresh": "refresh",
     }[intent["type"]]
     update = {"intent": intent, "messages": msg}
     if intent["type"] == "new_search":
@@ -107,7 +114,8 @@ def human_feedback(state: AgentState) -> Command:
 HELP = ("You can ask me to: find candidates (\"Find me candidates with React and 3+ years experience\"), "
         "refine (\"also require Kafka\", \"make it 6+ years\", \"drop Redis\"), compare (\"compare the top 3\"), "
         "explain (\"why did Aarav rank higher than Priya?\"), get interview questions (\"questions for #1\"), "
-        "run multi-round screening (\"screen them\"), show strengths and gaps (\"details on Priya\"), or say \"exit\".")
+        "run multi-round screening (\"screen them\"), show strengths and gaps (\"details on Priya\"), "
+        "check for new resumes (\"any new resumes?\"), or say \"exit\".")
 
 
 def classify(text: str, state: AgentState) -> dict:
@@ -115,6 +123,8 @@ def classify(text: str, state: AgentState) -> dict:
     names = _mentioned(text, state.get("candidates", []))
     if t in {"exit", "quit", "bye", "done", "q"}:
         return {"type": "exit", "text": text}
+    if "new resume" in t or "refresh" in t or "new applicant" in t:
+        return {"type": "refresh", "text": text}
     if "compare" in t or "side by side" in t or " vs " in t:
         n = re.search(r"top\s*(\d+)", t)
         return {"type": "compare", "text": text, "names": names, "top": int(n.group(1)) if n else 3}
@@ -203,6 +213,7 @@ def screen(state: AgentState) -> dict:
                      + (f" Suggestions: {' '.join(d['suggestions'])}" if d["suggestions"] else ""))
     text = "\n".join(lines)
     tools.save_report(text, "reports/screening_report.md")
+    tools.record_decisions(round3, round1)
     return {**_say(text), "screening": {"pool": pool_size, "round1": round1, "round2": round2, "round3": round3}}
 
 
@@ -217,7 +228,26 @@ def details(state: AgentState) -> dict:
             "\nGaps:\n" + "\n".join(f"- {g}" for g in a["gaps"] or ["none"]) +
             ("\nTo improve:\n" + "\n".join(f"- {s}" for s in d["suggestions"]) if d["suggestions"] else "") +
             (f"\n\n{a['assessment']}" if a.get("assessment") else ""))
+    past = tools.candidate_history(target["candidate_name"]).get("decisions", [])
+    if past:
+        text += f"\n\nEarlier decisions: " + ", ".join(f"{p['decision']} ({p['created_at'][:10]})" for p in past[:3])
     return _say(text)
+
+
+def refresh(state: AgentState) -> dict:
+    """Pick up resumes added since the session started (filesystem MCP watch_directory + batch_process)."""
+    r = tools.check_new_resumes(cursor=state.get("watch_cursor", ""))
+    if not r["indexed"]:
+        return {**_say("No new resumes since I last checked."), "watch_cursor": r["cursor"]}
+    req = tools.to_matcher_requirements(state["requirements"])
+    results = [c for c in tools.rag_search(state["query"], k=SHORTLIST_SIZE, requirements=req) if c["match_score"] >= MIN_SCORE]
+    names = {c["candidate_name"] for c in state["candidates"]}
+    joined = [c["candidate_name"] for c in results if c["candidate_name"] not in names]
+    for i, c in enumerate(results, 1):
+        c["rank"] = i
+    msg = f"Indexed {len(r['indexed'])} new resume(s): {', '.join(r['indexed'])}. " + (
+        f"New in the shortlist: {', '.join(joined)}." if joined else "None of them made the shortlist.")
+    return {**_say(msg), "candidates": results, "watch_cursor": r["cursor"]}
 
 
 def help_node(state: AgentState) -> dict:
@@ -327,9 +357,9 @@ def build_graph(checkpointer=None):
     g.add_node("rank_candidates", rank_candidates)
     g.add_node("generate_report", generate_report)
     g.add_node("human_feedback", human_feedback, destinations=(
-        "extract_requirements", "parse_jd", "compare", "explain", "questions", "screen", "details", "help", END))
+        "extract_requirements", "parse_jd", "compare", "explain", "questions", "screen", "details", "help", "refresh", END))
     for name, fn in (("compare", compare), ("explain", explain), ("questions", questions), ("screen", screen),
-                     ("details", details), ("help", help_node)):
+                     ("details", details), ("help", help_node), ("refresh", refresh)):
         g.add_node(name, fn)
         g.add_edge(name, "human_feedback")
     g.add_edge(START, "parse_jd")

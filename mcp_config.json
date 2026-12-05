@@ -1,0 +1,14 @@
+{
+  "filesystem": {
+    "roots": ["data", "reports"],
+    "allowed_extensions": [".txt", ".pdf", ".docx", ".md", ".json"],
+    "max_file_size_mb": 10,
+    "batch_max_workers": 8,
+    "batch_max_files": 500,
+    "watch_poll_interval_seconds": 1.0,
+    "watch_max_timeout_seconds": 300
+  },
+  "candidate_db": {
+    "path": "reports/candidates.db"
+  }
+}

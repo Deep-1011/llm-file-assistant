@@ -1,0 +1,6 @@
+{
+  "servers": {
+    "filesystem": { "command": "python", "args": ["filesystem_mcp_server.py"] },
+    "candidate_db": { "command": "python", "args": ["candidate_db_mcp_server.py"] }
+  }
+}

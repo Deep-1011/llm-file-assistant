@@ -11,16 +11,26 @@ config.GROQ_API_KEY = ""
 
 import agent_tools  # noqa: E402
 from matching_agent import MatchingAgent, build_graph  # noqa: E402
+from mcp_client import MCPHub  # noqa: E402
 from resume_rag import build_index, get_collection  # noqa: E402
 
 
 @pytest.fixture(scope="module", autouse=True)
 def collection(tmp_path_factory):
+    db = tmp_path_factory.mktemp("db") / "agent.db"
+    hub = MCPHub.from_config(env={"CANDIDATE_DB": str(db)})
+    agent_tools.set_hub(hub)
     path = str(tmp_path_factory.mktemp("chroma"))
-    build_index("data/resumes", reset=True, path=path)
+    build_index("data/resumes", reset=True, path=path, via_mcp=True, hub=hub)
     c = get_collection(path=path)
     agent_tools.set_collection(c)
-    return c
+    yield c
+    hub.close()
+
+
+def test_agent_has_no_direct_file_access():
+    src = open(os.path.join(os.path.dirname(__file__), "..", "agent_tools.py")).read()
+    assert "fs_tools" not in src and "open(" not in src
 
 
 def jd(name):
@@ -92,6 +102,8 @@ def test_flow6_multi_round_screening():
     assert {d["decision"] for d in s["round3"]} <= {"HIRE", "BORDERLINE", "NO HIRE"}
     assert "Round 3" in out
     assert os.path.exists("reports/screening_report.md")
+    hist = agent_tools.candidate_history(s["round3"][0]["candidate"])
+    assert hist["decisions"], "decisions recorded in the candidate-db MCP server"
 
 
 def test_flow7_new_search_help_and_exit():
@@ -102,3 +114,20 @@ def test_flow7_new_search_help_and_exit():
     assert "Kubernetes" in a.state["requirements"]["must_have_skills"]
     a.send("exit")
     assert a.finished
+
+
+def test_flow8_new_resume_arrives_mid_conversation():
+    a = MatchingAgent("flow8")
+    a.start("Find me candidates with Kubernetes, Terraform and Helm and 4+ years experience")
+    target = "data/resumes/zz_new_applicant.txt"
+    with open(target, "w") as f:
+        f.write("""Zoya Newcomer\nDevOps Engineer\n\nSUMMARY\nDevOps Engineer with 9 years of experience. Kubernetes, Terraform, Helm.\n\n"""
+                """SKILLS\nKubernetes, Terraform, Helm, AWS, Docker, CI/CD, Linux, Prometheus\n\nEXPERIENCE\n"""
+                """Senior DevOps Engineer | Example Corp | 2017 - Present\n- Ran Kubernetes and Terraform for 40 services\n""")
+    try:
+        out = a.send("any new resumes?")
+        assert "zz_new_applicant.txt" in out and "Zoya Newcomer" in out
+        assert "Zoya Newcomer" in [c["candidate_name"] for c in a.state["candidates"]]
+    finally:
+        os.remove(target)
+        agent_tools.collection().delete(where={"resume_path": target})

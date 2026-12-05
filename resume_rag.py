@@ -4,8 +4,11 @@ Loads resumes with the Milestone 1 file system tools, splits them into section-a
 embeds them with a Hugging Face sentence-transformer (all-MiniLM-L6-v2, run locally through ChromaDB's ONNX runtime),
 and stores chunks plus extracted metadata in a persistent ChromaDB collection.
 
+Files are read through the filesystem MCP server (batch_process) unless --direct is given.
+
 Usage:
     python resume_rag.py --reset          # (re)index data/resumes
+    python resume_rag.py --watch          # index new resumes as they arrive (watch_directory)
     python resume_rag.py --stats
 """
 import argparse
@@ -189,11 +192,30 @@ def index_resume(collection, doc: dict) -> int:
     return len(chunks)
 
 
-def build_index(directory: str = None, reset: bool = False, path: str = None) -> dict:
+def load_resumes_via_mcp(directory: str, hub=None) -> list:
+    """Read every resume through the filesystem MCP server's batch_process tool."""
+    from mcp_client import MCPHub
+    own = hub is None
+    hub = hub or MCPHub.from_config(only=["filesystem"])
+    try:
+        batch = hub.call("filesystem", "batch_process", {"directory": directory, "operation": "read"})
+    finally:
+        if own:
+            hub.close()
+    docs = []
+    for r in batch["results"]:
+        if r["ok"] and r["path"].lower().endswith(SUPPORTED) and r["content"].strip():
+            docs.append({"path": r["path"], "filename": r["metadata"]["filename"], "content": r["content"]})
+        elif not r["ok"]:
+            print(f"Skipping {r['path']}: {r['error']['message']}")
+    return docs
+
+
+def build_index(directory: str = None, reset: bool = False, path: str = None, via_mcp: bool = False, hub=None) -> dict:
     directory = directory or config.RESUME_DIR
     started = time.perf_counter()
     collection = get_collection(reset=reset, path=path)
-    docs = load_resumes(directory)
+    docs = load_resumes_via_mcp(directory, hub) if via_mcp else load_resumes(directory)
     total_chunks = sum(index_resume(collection, d) for d in docs)
     return {"resumes": len(docs), "chunks": total_chunks, "seconds": round(time.perf_counter() - started, 2)}
 
@@ -203,12 +225,23 @@ def main():
     ap.add_argument("--dir", default=config.RESUME_DIR)
     ap.add_argument("--reset", action="store_true", help="drop and rebuild the collection")
     ap.add_argument("--stats", action="store_true")
+    ap.add_argument("--direct", action="store_true", help="read files directly instead of through the MCP server")
+    ap.add_argument("--watch", action="store_true", help="keep watching the folder (via MCP) and index new resumes")
     args = ap.parse_args()
+    if args.watch:
+        import agent_tools
+        cursor = ""
+        print(f"Watching {args.dir} for new resumes (Ctrl+C to stop)")
+        while True:
+            r = agent_tools.check_new_resumes(args.dir, timeout_seconds=30, cursor=cursor)
+            cursor = r["cursor"]
+            if r["indexed"]:
+                print("Indexed:", ", ".join(r["indexed"]))
     if args.stats:
         c = get_collection()
         print(json.dumps({"chunks": c.count()}, indent=2))
         return
-    print(json.dumps(build_index(args.dir, reset=args.reset), indent=2))
+    print(json.dumps(build_index(args.dir, reset=args.reset, via_mcp=not args.direct), indent=2))
 
 
 if __name__ == "__main__":

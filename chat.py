@@ -5,17 +5,14 @@ python chat.py data/job_descriptions/jd_react_frontend.txt
 """
 import sys
 
-from fs_tools import read_file
+import agent_tools
 from matching_agent import HELP, MatchingAgent
 
 
 def main():
     agent = MatchingAgent()
     if len(sys.argv) > 1:
-        r = read_file(sys.argv[1])
-        if not r["success"]:
-            raise SystemExit(r["error"])
-        first = r["content"]
+        first = agent_tools.hub().call("filesystem", "read_file", {"path": sys.argv[1]})["content"]
     else:
         print("Profile matching agent. " + HELP + "\n")
         first = input("You: ").strip()
@@ -27,6 +24,7 @@ def main():
             break
         if msg:
             print("\nAgent:\n" + agent.send(msg) + "\n")
+    agent_tools.hub().close()
 
 
 if __name__ == "__main__":

@@ -1,18 +1,34 @@
 """Tools available to the matching agent.
 
-- Milestone 1 file system tools: read_file, list_files, search_in_file, write_file
+File access no longer imports the Milestone 1 functions directly. Every read, search, write and directory watch
+goes through the filesystem MCP server, and shortlists and decisions go to the candidate-db MCP server.
+
+- MCP filesystem server: read_file, list_files, search_in_file, write_file, watch_directory, batch_process
+- MCP candidate-db server: save_shortlist, record_decision, get_candidate_history
 - Milestone 2 RAG search: rag_search
-- New tools: extract_requirements, compare_candidates, generate_interview_questions, deep_analysis, hire_decision
+- Agent tools: extract_requirements, compare_candidates, generate_interview_questions, deep_analysis, hire_decision
 """
-import os
 import re
 
 import job_matcher
 import llm
-from fs_tools import list_files, read_file, search_in_file, write_file  # noqa: F401  (exposed to the agent)
+from mcp_client import MCPHub, MCPToolError
 from resume_rag import find_skills, get_collection
 
 _collection = None
+_hub = None
+
+
+def hub() -> MCPHub:
+    global _hub
+    if _hub is None:
+        _hub = MCPHub.from_config()
+    return _hub
+
+
+def set_hub(h):
+    global _hub
+    _hub = h
 
 
 def collection():
@@ -78,8 +94,11 @@ def to_matcher_requirements(req: dict) -> dict:
 
 # ------------------------------------------------------------------ compare_candidates
 def _resume_text(path: str) -> str:
-    r = read_file(path)
-    return r["content"] if r.get("success") else ""
+    try:
+        return hub().call("filesystem", "read_file", {"path": path})["content"]
+    except MCPToolError as e:
+        print(f"[mcp] {e}")
+        return ""
 
 
 def compare_candidates(candidates: list, requirements: dict) -> dict:
@@ -201,5 +220,46 @@ def hire_decision(analysis: dict) -> dict:
 
 
 def save_report(markdown: str, path: str = "reports/latest_report.md") -> dict:
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    return write_file(path, markdown)
+    return hub().call("filesystem", "write_file", {"path": path, "content": markdown})
+
+
+# ------------------------------------------------------------------ candidate-db MCP server (bonus)
+def save_shortlist(query: str, requirements: dict, candidates: list):
+    if not candidates or not hub().has("candidate_db"):
+        return None
+    slim = [{k: c[k] for k in ("candidate_name", "resume_path", "match_score")} for c in candidates]
+    return hub().call("candidate_db", "save_shortlist", {"query": query[:500], "requirements": requirements, "candidates": slim})
+
+
+def record_decisions(decisions: list, candidates: list):
+    if not hub().has("candidate_db"):
+        return
+    paths = {c["candidate_name"]: c["resume_path"] for c in candidates}
+    for d in decisions:
+        hub().call("candidate_db", "record_decision", {
+            "candidate_name": d["candidate"], "decision": d["decision"], "score": d["score"],
+            "resume_path": paths.get(d["candidate"], ""), "notes": " ".join(d["suggestions"])})
+
+
+def candidate_history(name: str) -> dict:
+    if not hub().has("candidate_db"):
+        return {}
+    return hub().call("candidate_db", "get_candidate_history", {"candidate_name": name})
+
+
+# ------------------------------------------------------------------ new resumes (watch_directory + batch_process)
+def check_new_resumes(directory: str = "data/resumes", timeout_seconds: float = 2, cursor: str = "") -> dict:
+    """Ask the filesystem server for resumes added since `cursor`, and index them into the vector store."""
+    from resume_rag import index_resume
+    change = hub().call("filesystem", "watch_directory",
+                        {"directory": directory, "timeout_seconds": timeout_seconds, "since": cursor})
+    files = change["new_files"] + change["modified_files"]
+    indexed = []
+    if files:
+        batch = hub().call("filesystem", "batch_process",
+                           {"paths": [f"{directory}/{f}" for f in files], "operation": "read"})
+        for r in batch["results"]:
+            if r["ok"]:
+                index_resume(collection(), {"path": r["path"], "filename": r["metadata"]["filename"], "content": r["content"]})
+                indexed.append(r["metadata"]["filename"])
+    return {"indexed": indexed, "removed": change["removed_files"], "cursor": change["cursor"]}
