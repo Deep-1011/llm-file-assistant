@@ -1,0 +1,23 @@
+Vikram Bose
+DevOps Engineer
+Email: vikram.bose@example.com | Phone: +91-90000-10076 | Location: Mumbai
+
+SUMMARY
+DevOps Engineer with 4 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Python, Prometheus, Jenkins
+
+EXPERIENCE
+DevOps Engineer | Vertex Cloud | 2024 - Present
+- Automated server provisioning with Ansible across 400 Linux hosts
+- Migrated 3 services to Kubernetes on AWS EKS using Helm and Terraform
+DevOps Engineer | Kite Commerce | 2022 - 2024
+- Automated server provisioning with Ansible across 700 Linux hosts
+- Migrated 15 services to Kubernetes on AWS EKS using Helm and Terraform
+
+EDUCATION
+B.Tech in Computer Science | IIIT Hyderabad | 2021
+
+PROJECTS
+- Cut deployment time by 30% with Jenkins and GitHub Actions pipelines (personal project)

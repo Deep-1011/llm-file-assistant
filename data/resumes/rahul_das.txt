@@ -1,0 +1,23 @@
+Rahul Das
+Machine Learning Engineer
+Email: rahul.das@example.com | Phone: +91-90000-10048 | Location: Mumbai
+
+SUMMARY
+Machine Learning Engineer with 5 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, MLflow, Hugging Face, AWS SageMaker
+
+EXPERIENCE
+Senior Machine Learning Engineer | Vertex Cloud | 2023 - Present
+- Trained and deployed NLP models with PyTorch and Hugging Face for 7M documents
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+Machine Learning Engineer | Nimbus Labs | 2021 - 2023
+- Trained and deployed NLP models with PyTorch and Hugging Face for 2M documents
+- Set up MLflow experiment tracking and model registry for 11 data scientists
+
+EDUCATION
+B.Tech in Computer Science | Delhi Technological University | 2020
+
+PROJECTS
+- Improved fraud model recall by 30% using gradient boosting and feature engineering (personal project)

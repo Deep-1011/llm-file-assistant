@@ -1,0 +1,20 @@
+Mohit Rao
+DevOps Engineer
+Email: mohit.rao@example.com | Phone: +91-90000-10068 | Location: Pune
+
+SUMMARY
+DevOps Engineer with 1 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Jenkins, Python, Helm
+
+EXPERIENCE
+DevOps Engineer | Sparrow Fintech | 2025 - Present
+- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform
+- Automated server provisioning with Ansible across 800 Linux hosts
+
+EDUCATION
+MCA | IIIT Hyderabad | 2024
+
+PROJECTS
+- Cut deployment time by 30% with Jenkins and GitHub Actions pipelines (personal project)

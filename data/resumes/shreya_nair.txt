@@ -1,23 +1,26 @@
 Shreya Nair
-Data Engineer
-Email: shreya.nair@example.com | Phone: +91-90000-10021 | Location: Mumbai
+Frontend Engineer
+Email: shreya.nair@example.com | Phone: +91-90000-10021 | Location: Chennai
 
 SUMMARY
-Data Engineer with 5 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+Frontend Engineer with 6 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
 
 SKILLS
-Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, BigQuery, Snowflake, Kafka
+JavaScript, TypeScript, React, Redux, HTML, CSS, Next.js, Tailwind CSS, Jest
 
 EXPERIENCE
-Senior Data Engineer | Sparrow Fintech | 2023 - Present
-- Orchestrated 12 Airflow DAGs feeding a Snowflake warehouse
-- Streamed clickstream events through Kafka into BigQuery
-Data Engineer | Sparrow Fintech | 2021 - 2023
-- Streamed clickstream events through Kafka into BigQuery
-- Built Spark ETL pipelines processing 4 TB of data daily
+Senior Frontend Engineer | BluePeak Tech | 2023 - Present
+- Migrated a legacy jQuery app to React with Redux Toolkit
+- Improved Lighthouse performance score by 29% through code splitting
+Frontend Engineer | Orbitware | 2021 - 2023
+- Built a React and TypeScript design system used by 11 product teams
+- Improved Lighthouse performance score by 41% through code splitting
+Frontend Engineer | Cedar Analytics | 2020 - 2021
+- Shipped server-side rendering with Next.js for 1M monthly users
+- Migrated a legacy jQuery app to React with Redux Toolkit
 
 EDUCATION
-B.E. in Information Technology | VIT Vellore | 2020
+MCA | IIIT Hyderabad | 2019
 
 PROJECTS
-- Streamed clickstream events through Kafka into BigQuery (personal project)
+- Improved Lighthouse performance score by 30% through code splitting (personal project)

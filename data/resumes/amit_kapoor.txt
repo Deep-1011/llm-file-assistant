@@ -1,0 +1,23 @@
+Amit Kapoor
+Data Engineer
+Email: amit.kapoor@example.com | Phone: +91-90000-10060 | Location: Hyderabad
+
+SUMMARY
+Data Engineer with 4 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, dbt, Kafka, Snowflake
+
+EXPERIENCE
+Data Engineer | Nimbus Labs | 2023 - Present
+- Streamed clickstream events through Kafka into BigQuery
+- Reduced pipeline cost by 43% by moving batch jobs to incremental dbt models
+Data Engineer | Orbitware | 2022 - 2023
+- Built Spark ETL pipelines processing 9 TB of data daily
+- Orchestrated 8 Airflow DAGs feeding a Snowflake warehouse
+
+EDUCATION
+B.Tech in Computer Science | BITS Pilani | 2022
+
+PROJECTS
+- Reduced pipeline cost by 30% by moving batch jobs to incremental dbt models (personal project)

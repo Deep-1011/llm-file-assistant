@@ -1,0 +1,26 @@
+Arjun Nair
+Machine Learning Engineer
+Email: arjun.nair@example.com | Phone: +91-90000-10044 | Location: Pune
+
+SUMMARY
+Machine Learning Engineer with 7 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, Docker, AWS SageMaker, LangChain
+
+EXPERIENCE
+Senior Machine Learning Engineer | Vertex Cloud | 2023 - Present
+- Trained and deployed NLP models with PyTorch and Hugging Face for 7M documents
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+Machine Learning Engineer | Cedar Analytics | 2021 - 2023
+- Improved fraud model recall by 49% using gradient boosting and feature engineering
+- Trained and deployed NLP models with PyTorch and Hugging Face for 6M documents
+Machine Learning Engineer | Helix Softworks | 2019 - 2021
+- Trained and deployed NLP models with PyTorch and Hugging Face for 2M documents
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+
+EDUCATION
+MCA | Pune Institute of Computer Technology | 2019
+
+PROJECTS
+- Trained and deployed NLP models with PyTorch and Hugging Face for 2M documents (personal project)

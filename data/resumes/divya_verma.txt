@@ -1,0 +1,26 @@
+Divya Verma
+Java Developer
+Email: divya.verma@example.com | Phone: +91-90000-10095 | Location: Pune
+
+SUMMARY
+Java Developer with 7 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Kubernetes, Redis, AWS
+
+EXPERIENCE
+Senior Java Developer | Lumen Data | 2023 - Present
+- Introduced Kafka event streaming between 14 payment services
+- Improved MySQL query performance by 18% with indexing and Hibernate tuning
+Java Developer | Orbitware | 2021 - 2023
+- Developed Spring Boot microservices handling 7M transactions per day
+- Introduced Kafka event streaming between 10 payment services
+Java Developer | Kite Commerce | 2019 - 2021
+- Wrote JUnit and integration tests raising coverage to 58%
+- Introduced Kafka event streaming between 15 payment services
+
+EDUCATION
+B.Tech in Computer Science | National Institute of Technology, Trichy | 2018
+
+PROJECTS
+- Improved MySQL query performance by 30% with indexing and Hibernate tuning (personal project)

@@ -1,0 +1,20 @@
+Ananya Sharma
+Machine Learning Engineer
+Email: ananya.sharma@example.com | Phone: +91-90000-10041 | Location: Gurugram
+
+SUMMARY
+Machine Learning Engineer with 2 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, TensorFlow, Docker, MLflow
+
+EXPERIENCE
+Machine Learning Engineer | Sparrow Fintech | 2024 - Present
+- Trained and deployed NLP models with PyTorch and Hugging Face for 6M documents
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+
+EDUCATION
+MCA | VIT Vellore | 2023
+
+PROJECTS
+- Built an LLM-based retrieval pipeline with LangChain and a vector database (personal project)

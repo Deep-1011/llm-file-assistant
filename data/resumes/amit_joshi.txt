@@ -1,0 +1,29 @@
+Amit Joshi
+Java Developer
+Email: amit.joshi@example.com | Phone: +91-90000-10096 | Location: Pune
+
+SUMMARY
+Java Developer with 10 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Docker, JUnit, Kubernetes
+
+EXPERIENCE
+Senior Java Developer | Cedar Analytics | 2023 - Present
+- Improved MySQL query performance by 20% with indexing and Hibernate tuning
+- Introduced Kafka event streaming between 8 payment services
+Java Developer | Lumen Data | 2021 - 2023
+- Introduced Kafka event streaming between 10 payment services
+- Developed Spring Boot microservices handling 9M transactions per day
+Java Developer | Cedar Analytics | 2019 - 2021
+- Developed Spring Boot microservices handling 6M transactions per day
+- Wrote JUnit and integration tests raising coverage to 39%
+Java Developer | Lumen Data | 2016 - 2019
+- Wrote JUnit and integration tests raising coverage to 30%
+- Developed Spring Boot microservices handling 9M transactions per day
+
+EDUCATION
+M.Tech in Computer Science | VIT Vellore | 2016
+
+PROJECTS
+- Improved MySQL query performance by 30% with indexing and Hibernate tuning (personal project)

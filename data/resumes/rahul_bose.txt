@@ -1,20 +1,20 @@
 Rahul Bose
-Machine Learning Engineer
-Email: rahul.bose@example.com | Phone: +91-90000-10012 | Location: Mumbai
+Backend Engineer
+Email: rahul.bose@example.com | Phone: +91-90000-10012 | Location: Pune
 
 SUMMARY
-Machine Learning Engineer with 1 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+Backend Engineer with 2 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
 
 SKILLS
-Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, LangChain, Hugging Face, Docker
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, Kubernetes, Kafka, AWS
 
 EXPERIENCE
-Machine Learning Engineer | Quantix Systems | 2025 - Present
-- Trained and deployed NLP models with PyTorch and Hugging Face for 9M documents
-- Improved fraud model recall by 23% using gradient boosting and feature engineering
+Backend Engineer | Nimbus Labs | 2024 - Present
+- Owned CI/CD with GitHub Actions and Docker for 13 microservices
+- Cut p95 latency by 32% by adding Redis caching and query optimisation
 
 EDUCATION
-MCA | Pune Institute of Computer Technology | 2025
+M.Tech in Computer Science | Pune Institute of Computer Technology | 2023
 
 PROJECTS
-- Improved fraud model recall by 30% using gradient boosting and feature engineering (personal project)
+- Owned CI/CD with GitHub Actions and Docker for 4 microservices (personal project)

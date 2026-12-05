@@ -1,0 +1,29 @@
+Harsh Nair
+Data Engineer
+Email: harsh.nair@example.com | Phone: +91-90000-10062 | Location: Mumbai
+
+SUMMARY
+Data Engineer with 10 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, Hadoop, Snowflake, dbt
+
+EXPERIENCE
+Senior Data Engineer | Quantix Systems | 2023 - Present
+- Built Spark ETL pipelines processing 6 TB of data daily
+- Reduced pipeline cost by 26% by moving batch jobs to incremental dbt models
+Data Engineer | Lumen Data | 2020 - 2023
+- Built Spark ETL pipelines processing 9 TB of data daily
+- Reduced pipeline cost by 50% by moving batch jobs to incremental dbt models
+Data Engineer | Quantix Systems | 2017 - 2020
+- Built Spark ETL pipelines processing 7 TB of data daily
+- Reduced pipeline cost by 37% by moving batch jobs to incremental dbt models
+Data Engineer | Helix Softworks | 2016 - 2017
+- Orchestrated 14 Airflow DAGs feeding a Snowflake warehouse
+- Reduced pipeline cost by 23% by moving batch jobs to incremental dbt models
+
+EDUCATION
+B.E. in Information Technology | BITS Pilani | 2015
+
+PROJECTS
+- Streamed clickstream events through Kafka into BigQuery (personal project)

@@ -6,92 +6,202 @@
       "rohan_kulkarni.txt",
       "sneha_nair.txt",
       "vikram_patel.txt",
-      "ananya_pillai.txt"
-    ],
-    "qualified": [
-      "sneha_nair.txt",
-      "vikram_patel.txt",
-      "ananya_pillai.txt"
-    ]
-  },
-  "jd_react_frontend.txt": {
-    "relevant": [
+      "ananya_pillai.txt",
       "karan_mehta.txt",
       "meera_das.txt",
       "arjun_iyer.txt",
       "ishita_rao.txt",
       "dev_malhotra.txt",
-      "kavya_gupta.txt"
-    ],
-    "qualified": [
-      "arjun_iyer.txt",
-      "ishita_rao.txt",
-      "dev_malhotra.txt",
-      "kavya_gupta.txt"
-    ]
-  },
-  "jd_ml_engineer_nlp.txt": {
-    "relevant": [
+      "kavya_gupta.txt",
       "rahul_bose.txt",
       "nisha_verma.txt",
       "aditya_joshi.txt",
       "pooja_chopra.txt",
-      "siddharth_reddy.txt",
-      "riya_menon.txt"
+      "siddharth_reddy.txt"
     ],
     "qualified": [
+      "sneha_nair.txt",
+      "vikram_patel.txt",
+      "ananya_pillai.txt",
+      "dev_malhotra.txt",
+      "kavya_gupta.txt",
       "aditya_joshi.txt",
       "pooja_chopra.txt",
-      "siddharth_reddy.txt",
-      "riya_menon.txt"
+      "siddharth_reddy.txt"
     ]
   },
-  "jd_data_engineer.txt": {
+  "jd_react_frontend.txt": {
     "relevant": [
+      "riya_menon.txt",
       "manish_sharma.txt",
       "tanvi_kapoor.txt",
       "nikhil_kulkarni.txt",
       "shreya_nair.txt",
       "varun_patel.txt",
-      "divya_pillai.txt"
+      "divya_pillai.txt",
+      "amit_mehta.txt",
+      "neha_das.txt",
+      "harsh_iyer.txt",
+      "simran_rao.txt",
+      "yash_malhotra.txt",
+      "aditi_gupta.txt",
+      "kunal_bose.txt",
+      "lavanya_verma.txt",
+      "mohit_joshi.txt",
+      "sakshi_chopra.txt"
     ],
     "qualified": [
       "tanvi_kapoor.txt",
       "nikhil_kulkarni.txt",
       "shreya_nair.txt",
       "varun_patel.txt",
-      "divya_pillai.txt"
-    ]
-  },
-  "jd_devops_kubernetes.txt": {
-    "relevant": [
-      "amit_mehta.txt",
       "neha_das.txt",
       "harsh_iyer.txt",
       "simran_rao.txt",
       "yash_malhotra.txt",
-      "aditi_gupta.txt"
+      "kunal_bose.txt",
+      "lavanya_verma.txt",
+      "mohit_joshi.txt",
+      "sakshi_chopra.txt"
+    ]
+  },
+  "jd_ml_engineer_nlp.txt": {
+    "relevant": [
+      "gaurav_reddy.txt",
+      "pallavi_menon.txt",
+      "aarav_verma.txt",
+      "priya_joshi.txt",
+      "rohan_chopra.txt",
+      "sneha_reddy.txt",
+      "vikram_menon.txt",
+      "ananya_sharma.txt",
+      "karan_kapoor.txt",
+      "meera_kulkarni.txt",
+      "arjun_nair.txt",
+      "ishita_patel.txt",
+      "dev_pillai.txt",
+      "kavya_mehta.txt",
+      "rahul_das.txt",
+      "nisha_iyer.txt",
+      "aditya_rao.txt"
     ],
     "qualified": [
-      "simran_rao.txt",
-      "yash_malhotra.txt",
-      "aditi_gupta.txt"
+      "aarav_verma.txt",
+      "priya_joshi.txt",
+      "rohan_chopra.txt",
+      "sneha_reddy.txt",
+      "karan_kapoor.txt",
+      "meera_kulkarni.txt",
+      "arjun_nair.txt",
+      "ishita_patel.txt",
+      "kavya_mehta.txt",
+      "rahul_das.txt",
+      "nisha_iyer.txt",
+      "aditya_rao.txt"
+    ]
+  },
+  "jd_data_engineer.txt": {
+    "relevant": [
+      "pooja_malhotra.txt",
+      "siddharth_gupta.txt",
+      "riya_bose.txt",
+      "manish_verma.txt",
+      "tanvi_joshi.txt",
+      "nikhil_chopra.txt",
+      "shreya_reddy.txt",
+      "varun_menon.txt",
+      "divya_sharma.txt",
+      "amit_kapoor.txt",
+      "neha_kulkarni.txt",
+      "harsh_nair.txt",
+      "simran_patel.txt",
+      "yash_pillai.txt",
+      "aditi_mehta.txt",
+      "kunal_das.txt",
+      "lavanya_iyer.txt"
+    ],
+    "qualified": [
+      "siddharth_gupta.txt",
+      "riya_bose.txt",
+      "manish_verma.txt",
+      "tanvi_joshi.txt",
+      "nikhil_chopra.txt",
+      "varun_menon.txt",
+      "divya_sharma.txt",
+      "amit_kapoor.txt",
+      "neha_kulkarni.txt",
+      "harsh_nair.txt",
+      "simran_patel.txt",
+      "yash_pillai.txt",
+      "aditi_mehta.txt",
+      "kunal_das.txt",
+      "lavanya_iyer.txt"
+    ]
+  },
+  "jd_devops_kubernetes.txt": {
+    "relevant": [
+      "mohit_rao.txt",
+      "sakshi_malhotra.txt",
+      "gaurav_gupta.txt",
+      "pallavi_bose.txt",
+      "aarav_iyer.txt",
+      "priya_rao.txt",
+      "rohan_malhotra.txt",
+      "sneha_gupta.txt",
+      "vikram_bose.txt",
+      "ananya_verma.txt",
+      "karan_joshi.txt",
+      "meera_chopra.txt",
+      "arjun_reddy.txt",
+      "ishita_menon.txt",
+      "dev_sharma.txt",
+      "kavya_kapoor.txt",
+      "rahul_kulkarni.txt"
+    ],
+    "qualified": [
+      "pallavi_bose.txt",
+      "aarav_iyer.txt",
+      "priya_rao.txt",
+      "karan_joshi.txt",
+      "meera_chopra.txt",
+      "dev_sharma.txt",
+      "kavya_kapoor.txt",
+      "rahul_kulkarni.txt"
     ]
   },
   "jd_java_microservices.txt": {
     "relevant": [
-      "kunal_bose.txt",
-      "lavanya_verma.txt",
-      "mohit_joshi.txt",
-      "sakshi_chopra.txt",
-      "gaurav_reddy.txt",
-      "pallavi_menon.txt"
+      "nisha_nair.txt",
+      "aditya_patel.txt",
+      "pooja_pillai.txt",
+      "siddharth_mehta.txt",
+      "riya_das.txt",
+      "manish_iyer.txt",
+      "tanvi_rao.txt",
+      "nikhil_malhotra.txt",
+      "shreya_gupta.txt",
+      "varun_bose.txt",
+      "divya_verma.txt",
+      "amit_joshi.txt",
+      "neha_chopra.txt",
+      "harsh_reddy.txt",
+      "simran_menon.txt",
+      "yash_sharma.txt",
+      "aditi_kapoor.txt"
     ],
     "qualified": [
-      "mohit_joshi.txt",
-      "sakshi_chopra.txt",
-      "gaurav_reddy.txt",
-      "pallavi_menon.txt"
+      "pooja_pillai.txt",
+      "siddharth_mehta.txt",
+      "riya_das.txt",
+      "manish_iyer.txt",
+      "shreya_gupta.txt",
+      "varun_bose.txt",
+      "divya_verma.txt",
+      "amit_joshi.txt",
+      "harsh_reddy.txt",
+      "simran_menon.txt",
+      "yash_sharma.txt",
+      "aditi_kapoor.txt"
     ]
   }
 }

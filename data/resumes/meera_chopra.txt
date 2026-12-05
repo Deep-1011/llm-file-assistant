@@ -1,0 +1,32 @@
+Meera Chopra
+DevOps Engineer
+Email: meera.chopra@example.com | Phone: +91-90000-10079 | Location: Mumbai
+
+SUMMARY
+DevOps Engineer with 10 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Jenkins, Ansible, Python
+
+EXPERIENCE
+Senior DevOps Engineer | Orbitware | 2024 - Present
+- Cut deployment time by 25% with Jenkins and GitHub Actions pipelines
+- Migrated 13 services to Kubernetes on AWS EKS using Helm and Terraform
+DevOps Engineer | Nimbus Labs | 2021 - 2024
+- Built Prometheus and Grafana monitoring with on-call alerting
+- Cut deployment time by 49% with Jenkins and GitHub Actions pipelines
+DevOps Engineer | Cedar Analytics | 2019 - 2021
+- Automated server provisioning with Ansible across 100 Linux hosts
+- Migrated 14 services to Kubernetes on AWS EKS using Helm and Terraform
+DevOps Engineer | Sparrow Fintech | 2017 - 2019
+- Migrated 7 services to Kubernetes on AWS EKS using Helm and Terraform
+- Cut deployment time by 56% with Jenkins and GitHub Actions pipelines
+DevOps Engineer | Vertex Cloud | 2016 - 2017
+- Cut deployment time by 32% with Jenkins and GitHub Actions pipelines
+- Built Prometheus and Grafana monitoring with on-call alerting
+
+EDUCATION
+B.E. in Information Technology | National Institute of Technology, Trichy | 2015
+
+PROJECTS
+- Built Prometheus and Grafana monitoring with on-call alerting (personal project)

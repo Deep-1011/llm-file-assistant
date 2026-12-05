@@ -1,0 +1,23 @@
+Meera Kulkarni
+Machine Learning Engineer
+Email: meera.kulkarni@example.com | Phone: +91-90000-10043 | Location: Chennai
+
+SUMMARY
+Machine Learning Engineer with 4 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, Hugging Face, TensorFlow, Docker
+
+EXPERIENCE
+Machine Learning Engineer | Quantix Systems | 2023 - Present
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+- Improved fraud model recall by 56% using gradient boosting and feature engineering
+Machine Learning Engineer | BluePeak Tech | 2022 - 2023
+- Trained and deployed NLP models with PyTorch and Hugging Face for 5M documents
+- Set up MLflow experiment tracking and model registry for 11 data scientists
+
+EDUCATION
+M.Tech in Computer Science | IIIT Hyderabad | 2021
+
+PROJECTS
+- Set up MLflow experiment tracking and model registry for 4 data scientists (personal project)

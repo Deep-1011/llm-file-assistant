@@ -1,0 +1,23 @@
+Pallavi Bose
+DevOps Engineer
+Email: pallavi.bose@example.com | Phone: +91-90000-10071 | Location: Hyderabad
+
+SUMMARY
+DevOps Engineer with 5 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Python, Jenkins, Ansible
+
+EXPERIENCE
+Senior DevOps Engineer | Orbitware | 2023 - Present
+- Migrated 10 services to Kubernetes on AWS EKS using Helm and Terraform
+- Built Prometheus and Grafana monitoring with on-call alerting
+DevOps Engineer | Sparrow Fintech | 2021 - 2023
+- Cut deployment time by 37% with Jenkins and GitHub Actions pipelines
+- Automated server provisioning with Ansible across 300 Linux hosts
+
+EDUCATION
+B.E. in Information Technology | Delhi Technological University | 2021
+
+PROJECTS
+- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform (personal project)

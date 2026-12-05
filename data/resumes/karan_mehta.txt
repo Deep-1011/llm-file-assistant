@@ -1,20 +1,20 @@
 Karan Mehta
-Frontend Engineer
+Backend Engineer
 Email: karan.mehta@example.com | Phone: +91-90000-10006 | Location: Pune
 
 SUMMARY
-Frontend Engineer with 1 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
+Backend Engineer with 1 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
 
 SKILLS
-JavaScript, TypeScript, React, Redux, HTML, CSS, Webpack, Next.js, Storybook
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, pytest, Celery, Kubernetes
 
 EXPERIENCE
-Frontend Engineer | Cedar Analytics | 2025 - Present
-- Built a React and TypeScript design system used by 13 product teams
-- Migrated a legacy jQuery app to React with Redux Toolkit
+Backend Engineer | Cedar Analytics | 2025 - Present
+- Designed REST APIs serving 3M requests/day with FastAPI and PostgreSQL
+- Built asynchronous job pipelines with Celery and RabbitMQ
 
 EDUCATION
 MCA | BITS Pilani | 2024
 
 PROJECTS
-- Improved Lighthouse performance score by 30% through code splitting (personal project)
+- Cut p95 latency by 30% by adding Redis caching and query optimisation (personal project)

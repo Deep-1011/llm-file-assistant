@@ -1,0 +1,26 @@
+Sneha Reddy
+Machine Learning Engineer
+Email: sneha.reddy@example.com | Phone: +91-90000-10039 | Location: Bengaluru
+
+SUMMARY
+Machine Learning Engineer with 8 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, AWS SageMaker, MLflow, Hugging Face
+
+EXPERIENCE
+Senior Machine Learning Engineer | Helix Softworks | 2023 - Present
+- Trained and deployed NLP models with PyTorch and Hugging Face for 5M documents
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+Machine Learning Engineer | Quantix Systems | 2020 - 2023
+- Set up MLflow experiment tracking and model registry for 7 data scientists
+- Improved fraud model recall by 39% using gradient boosting and feature engineering
+Machine Learning Engineer | Lumen Data | 2018 - 2020
+- Set up MLflow experiment tracking and model registry for 7 data scientists
+- Improved fraud model recall by 16% using gradient boosting and feature engineering
+
+EDUCATION
+MCA | BITS Pilani | 2017
+
+PROJECTS
+- Trained and deployed NLP models with PyTorch and Hugging Face for 2M documents (personal project)

@@ -1,0 +1,23 @@
+Harsh Reddy
+Java Developer
+Email: harsh.reddy@example.com | Phone: +91-90000-10098 | Location: Gurugram
+
+SUMMARY
+Java Developer with 3 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Kafka, Docker, AWS
+
+EXPERIENCE
+Java Developer | Kite Commerce | 2024 - Present
+- Wrote JUnit and integration tests raising coverage to 36%
+- Introduced Kafka event streaming between 13 payment services
+Java Developer | Cedar Analytics | 2023 - 2024
+- Improved MySQL query performance by 45% with indexing and Hibernate tuning
+- Introduced Kafka event streaming between 8 payment services
+
+EDUCATION
+B.E. in Information Technology | VIT Vellore | 2022
+
+PROJECTS
+- Wrote JUnit and integration tests raising coverage to 30% (personal project)

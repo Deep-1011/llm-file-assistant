@@ -1,0 +1,20 @@
+Riya Bose
+Data Engineer
+Email: riya.bose@example.com | Phone: +91-90000-10053 | Location: Pune
+
+SUMMARY
+Data Engineer with 3 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, Hadoop, dbt, Kafka
+
+EXPERIENCE
+Data Engineer | Cedar Analytics | 2023 - Present
+- Built Spark ETL pipelines processing 7 TB of data daily
+- Streamed clickstream events through Kafka into BigQuery
+
+EDUCATION
+M.Tech in Computer Science | BITS Pilani | 2022
+
+PROJECTS
+- Orchestrated 4 Airflow DAGs feeding a Snowflake warehouse (personal project)

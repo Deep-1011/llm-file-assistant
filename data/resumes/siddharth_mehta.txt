@@ -1,0 +1,23 @@
+Siddharth Mehta
+Java Developer
+Email: siddharth.mehta@example.com | Phone: +91-90000-10088 | Location: Bengaluru
+
+SUMMARY
+Java Developer with 5 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Kafka, Redis, JUnit
+
+EXPERIENCE
+Senior Java Developer | Vertex Cloud | 2023 - Present
+- Introduced Kafka event streaming between 6 payment services
+- Wrote JUnit and integration tests raising coverage to 56%
+Java Developer | Kite Commerce | 2021 - 2023
+- Developed Spring Boot microservices handling 4M transactions per day
+- Improved MySQL query performance by 58% with indexing and Hibernate tuning
+
+EDUCATION
+B.E. in Information Technology | BITS Pilani | 2021
+
+PROJECTS
+- Introduced Kafka event streaming between 4 payment services (personal project)

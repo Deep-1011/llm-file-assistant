@@ -1,0 +1,26 @@
+Kunal Das
+Data Engineer
+Email: kunal.das@example.com | Phone: +91-90000-10066 | Location: Chennai
+
+SUMMARY
+Data Engineer with 6 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, Kafka, AWS, dbt
+
+EXPERIENCE
+Senior Data Engineer | Helix Softworks | 2024 - Present
+- Built Spark ETL pipelines processing 8 TB of data daily
+- Streamed clickstream events through Kafka into BigQuery
+Data Engineer | Vertex Cloud | 2021 - 2024
+- Streamed clickstream events through Kafka into BigQuery
+- Reduced pipeline cost by 38% by moving batch jobs to incremental dbt models
+Data Engineer | Nimbus Labs | 2020 - 2021
+- Orchestrated 8 Airflow DAGs feeding a Snowflake warehouse
+- Reduced pipeline cost by 30% by moving batch jobs to incremental dbt models
+
+EDUCATION
+MCA | Delhi Technological University | 2020
+
+PROJECTS
+- Built Spark ETL pipelines processing 2 TB of data daily (personal project)

@@ -1,0 +1,20 @@
+Shreya Reddy
+Data Engineer
+Email: shreya.reddy@example.com | Phone: +91-90000-10057 | Location: Gurugram
+
+SUMMARY
+Data Engineer with 1 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, Kafka, dbt, BigQuery
+
+EXPERIENCE
+Data Engineer | Cedar Analytics | 2025 - Present
+- Orchestrated 6 Airflow DAGs feeding a Snowflake warehouse
+- Streamed clickstream events through Kafka into BigQuery
+
+EDUCATION
+MCA | BITS Pilani | 2025
+
+PROJECTS
+- Built Spark ETL pipelines processing 2 TB of data daily (personal project)

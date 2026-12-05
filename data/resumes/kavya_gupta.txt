@@ -1,29 +1,32 @@
 Kavya Gupta
-Frontend Engineer
-Email: kavya.gupta@example.com | Phone: +91-90000-10011 | Location: Bengaluru
+Backend Engineer
+Email: kavya.gupta@example.com | Phone: +91-90000-10011 | Location: Hyderabad
 
 SUMMARY
-Frontend Engineer with 8 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
+Backend Engineer with 10 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
 
 SKILLS
-JavaScript, TypeScript, React, Redux, HTML, CSS, Next.js, Webpack, Storybook
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, GraphQL, Celery, AWS
 
 EXPERIENCE
-Senior Frontend Engineer | Orbitware | 2024 - Present
-- Built a React and TypeScript design system used by 6 product teams
-- Migrated a legacy jQuery app to React with Redux Toolkit
-Frontend Engineer | Helix Softworks | 2022 - 2024
-- Built a React and TypeScript design system used by 7 product teams
-- Improved Lighthouse performance score by 57% through code splitting
-Frontend Engineer | Quantix Systems | 2020 - 2022
-- Migrated a legacy jQuery app to React with Redux Toolkit
-- Improved Lighthouse performance score by 44% through code splitting
-Frontend Engineer | BluePeak Tech | 2018 - 2020
-- Shipped server-side rendering with Next.js for 2M monthly users
-- Migrated a legacy jQuery app to React with Redux Toolkit
+Senior Backend Engineer | Helix Softworks | 2024 - Present
+- Designed REST APIs serving 9M requests/day with FastAPI and PostgreSQL
+- Cut p95 latency by 57% by adding Redis caching and query optimisation
+Backend Engineer | Quantix Systems | 2022 - 2024
+- Built asynchronous job pipelines with Celery and RabbitMQ
+- Cut p95 latency by 44% by adding Redis caching and query optimisation
+Backend Engineer | BluePeak Tech | 2020 - 2022
+- Owned CI/CD with GitHub Actions and Docker for 11 microservices
+- Built asynchronous job pipelines with Celery and RabbitMQ
+Backend Engineer | Cedar Analytics | 2017 - 2020
+- Designed REST APIs serving 6M requests/day with FastAPI and PostgreSQL
+- Owned CI/CD with GitHub Actions and Docker for 14 microservices
+Backend Engineer | Sparrow Fintech | 2016 - 2017
+- Built asynchronous job pipelines with Celery and RabbitMQ
+- Owned CI/CD with GitHub Actions and Docker for 14 microservices
 
 EDUCATION
-B.E. in Information Technology | VIT Vellore | 2017
+M.Tech in Computer Science | Manipal Institute of Technology | 2016
 
 PROJECTS
-- Migrated a legacy jQuery app to React with Redux Toolkit (personal project)
+- Cut p95 latency by 30% by adding Redis caching and query optimisation (personal project)

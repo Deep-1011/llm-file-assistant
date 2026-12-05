@@ -1,0 +1,26 @@
+Priya Rao
+DevOps Engineer
+Email: priya.rao@example.com | Phone: +91-90000-10073 | Location: Gurugram
+
+SUMMARY
+DevOps Engineer with 8 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Prometheus, Jenkins, Grafana
+
+EXPERIENCE
+Senior DevOps Engineer | Orbitware | 2023 - Present
+- Built Prometheus and Grafana monitoring with on-call alerting
+- Cut deployment time by 51% with Jenkins and GitHub Actions pipelines
+DevOps Engineer | Kite Commerce | 2020 - 2023
+- Built Prometheus and Grafana monitoring with on-call alerting
+- Migrated 12 services to Kubernetes on AWS EKS using Helm and Terraform
+DevOps Engineer | BluePeak Tech | 2018 - 2020
+- Cut deployment time by 38% with Jenkins and GitHub Actions pipelines
+- Migrated 8 services to Kubernetes on AWS EKS using Helm and Terraform
+
+EDUCATION
+MCA | Delhi Technological University | 2018
+
+PROJECTS
+- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform (personal project)

@@ -1,0 +1,26 @@
+Manish Verma
+Data Engineer
+Email: manish.verma@example.com | Phone: +91-90000-10054 | Location: Hyderabad
+
+SUMMARY
+Data Engineer with 5 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, Kafka, BigQuery, Hadoop
+
+EXPERIENCE
+Senior Data Engineer | BluePeak Tech | 2024 - Present
+- Reduced pipeline cost by 30% by moving batch jobs to incremental dbt models
+- Orchestrated 6 Airflow DAGs feeding a Snowflake warehouse
+Data Engineer | Kite Commerce | 2022 - 2024
+- Built Spark ETL pipelines processing 8 TB of data daily
+- Streamed clickstream events through Kafka into BigQuery
+Data Engineer | Cedar Analytics | 2021 - 2022
+- Reduced pipeline cost by 19% by moving batch jobs to incremental dbt models
+- Built Spark ETL pipelines processing 8 TB of data daily
+
+EDUCATION
+MCA | National Institute of Technology, Trichy | 2021
+
+PROJECTS
+- Reduced pipeline cost by 30% by moving batch jobs to incremental dbt models (personal project)

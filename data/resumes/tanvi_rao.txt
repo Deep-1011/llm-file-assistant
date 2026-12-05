@@ -1,0 +1,20 @@
+Tanvi Rao
+Java Developer
+Email: tanvi.rao@example.com | Phone: +91-90000-10091 | Location: Hyderabad
+
+SUMMARY
+Java Developer with 1 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Kubernetes, Kafka, Redis
+
+EXPERIENCE
+Java Developer | Sparrow Fintech | 2025 - Present
+- Introduced Kafka event streaming between 14 payment services
+- Improved MySQL query performance by 15% with indexing and Hibernate tuning
+
+EDUCATION
+B.Tech in Computer Science | Manipal Institute of Technology | 2024
+
+PROJECTS
+- Wrote JUnit and integration tests raising coverage to 30% (personal project)

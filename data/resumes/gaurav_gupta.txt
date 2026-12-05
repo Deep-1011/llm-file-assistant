@@ -1,0 +1,23 @@
+Gaurav Gupta
+DevOps Engineer
+Email: gaurav.gupta@example.com | Phone: +91-90000-10070 | Location: Mumbai
+
+SUMMARY
+DevOps Engineer with 3 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Grafana, Ansible, Prometheus
+
+EXPERIENCE
+DevOps Engineer | Kite Commerce | 2024 - Present
+- Cut deployment time by 51% with Jenkins and GitHub Actions pipelines
+- Migrated 3 services to Kubernetes on AWS EKS using Helm and Terraform
+DevOps Engineer | Sparrow Fintech | 2023 - 2024
+- Cut deployment time by 54% with Jenkins and GitHub Actions pipelines
+- Built Prometheus and Grafana monitoring with on-call alerting
+
+EDUCATION
+M.Tech in Computer Science | Delhi Technological University | 2022
+
+PROJECTS
+- Cut deployment time by 30% with Jenkins and GitHub Actions pipelines (personal project)

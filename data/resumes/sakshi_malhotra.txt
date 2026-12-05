@@ -1,0 +1,20 @@
+Sakshi Malhotra
+DevOps Engineer
+Email: sakshi.malhotra@example.com | Phone: +91-90000-10069 | Location: Hyderabad
+
+SUMMARY
+DevOps Engineer with 2 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Grafana, Jenkins, Prometheus
+
+EXPERIENCE
+DevOps Engineer | Cedar Analytics | 2024 - Present
+- Cut deployment time by 25% with Jenkins and GitHub Actions pipelines
+- Automated server provisioning with Ansible across 400 Linux hosts
+
+EDUCATION
+B.E. in Information Technology | IIIT Hyderabad | 2024
+
+PROJECTS
+- Built Prometheus and Grafana monitoring with on-call alerting (personal project)

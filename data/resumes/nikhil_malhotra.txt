@@ -1,0 +1,20 @@
+Nikhil Malhotra
+Java Developer
+Email: nikhil.malhotra@example.com | Phone: +91-90000-10092 | Location: Pune
+
+SUMMARY
+Java Developer with 2 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Kubernetes, JUnit, Kafka
+
+EXPERIENCE
+Java Developer | Nimbus Labs | 2024 - Present
+- Wrote JUnit and integration tests raising coverage to 48%
+- Developed Spring Boot microservices handling 5M transactions per day
+
+EDUCATION
+B.Tech in Computer Science | National Institute of Technology, Trichy | 2023
+
+PROJECTS
+- Introduced Kafka event streaming between 4 payment services (personal project)

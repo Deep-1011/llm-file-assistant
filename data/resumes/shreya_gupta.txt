@@ -1,0 +1,23 @@
+Shreya Gupta
+Java Developer
+Email: shreya.gupta@example.com | Phone: +91-90000-10093 | Location: Mumbai
+
+SUMMARY
+Java Developer with 4 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Docker, Kubernetes, AWS
+
+EXPERIENCE
+Java Developer | Orbitware | 2023 - Present
+- Improved MySQL query performance by 38% with indexing and Hibernate tuning
+- Introduced Kafka event streaming between 6 payment services
+Java Developer | Vertex Cloud | 2022 - 2023
+- Developed Spring Boot microservices handling 1M transactions per day
+- Improved MySQL query performance by 39% with indexing and Hibernate tuning
+
+EDUCATION
+B.Tech in Computer Science | IIIT Hyderabad | 2022
+
+PROJECTS
+- Introduced Kafka event streaming between 4 payment services (personal project)

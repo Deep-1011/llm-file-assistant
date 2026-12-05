@@ -30,10 +30,11 @@ def parse_job_description(jd: str) -> dict:
     required = find_skills(required_part)
     nice = [s for s in find_skills(nice_part) if s not in required]
     must_haves = []
-    for years, what in re.findall(r"(\d+)\+?\s*(?:years?|yrs?)\s+(?:of\s+)?([A-Za-z.+#/ ]+?)\s*(?:experience|exp\b|$)",
+    for years, what in re.findall(r"(\d+)\+?\s*(?:years?|yrs?)(?:\s+of)?((?:\s+[A-Za-z.+#/]+)*?)\s*(?:of\s+)?(?:experience|exp\b|$)",
                                   jd, re.IGNORECASE | re.MULTILINE):
         skill = find_skills(what)
-        must_haves.append({"min_years": int(years), "skill": skill[0] if skill else None, "text": f"{years}+ years {what.strip()}"})
+        label = f"{years}+ years {what.strip()}".strip()
+        must_haves.append({"min_years": int(years), "skill": skill[0] if skill else None, "text": label})
     min_years = max([m["min_years"] for m in must_haves], default=0)
     return {"required_skills": required, "nice_to_have": nice, "must_haves": must_haves, "min_years": min_years}
 
@@ -93,10 +94,11 @@ def _reasoning(name, matched, missing, sections, years, jd_info, unmet) -> str:
     return f"{name}: " + ", ".join(parts) + "."
 
 
-def match(jd: str, k: int = 10, enforce_must_haves: bool = True, collection=None, use_llm: bool = False) -> dict:
+def match(jd: str, k: int = 10, enforce_must_haves: bool = True, collection=None, use_llm: bool = False,
+          requirements: dict = None) -> dict:
     started = time.perf_counter()
     collection = collection or get_collection()
-    jd_info = parse_job_description(jd)
+    jd_info = requirements or parse_job_description(jd)
     semantic = semantic_search(collection, jd)
     all_meta = _candidates_from_store(collection)
 
@@ -110,7 +112,11 @@ def match(jd: str, k: int = 10, enforce_must_haves: bool = True, collection=None
         nice_cov = len(skills & nice) / len(nice) if nice else 0.0
         # Rescale cosine similarity (typically 0.2-0.7 for this model) into 0..1.
         sem_norm = max(0.0, min(1.0, (sem["score"] - 0.2) / 0.5))
-        score = 100 * (WEIGHTS["semantic"] * sem_norm + WEIGHTS["required"] * req_cov + WEIGHTS["nice"] * nice_cov)
+        w = dict(WEIGHTS)
+        if not nice:  # no nice-to-haves in the JD: give their weight to the required skills
+            w["required"] += w["nice"]
+            w["nice"] = 0.0
+        score = 100 * (w["semantic"] * sem_norm + w["required"] * req_cov + w["nice"] * nice_cov)
         unmet = _meets(meta, jd_info)
         if unmet:
             score *= 0.6

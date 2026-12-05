@@ -1,0 +1,23 @@
+Pooja Pillai
+Java Developer
+Email: pooja.pillai@example.com | Phone: +91-90000-10087 | Location: Hyderabad
+
+SUMMARY
+Java Developer with 3 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, JUnit, AWS, Redis
+
+EXPERIENCE
+Java Developer | Lumen Data | 2024 - Present
+- Introduced Kafka event streaming between 10 payment services
+- Improved MySQL query performance by 37% with indexing and Hibernate tuning
+Java Developer | Orbitware | 2023 - 2024
+- Wrote JUnit and integration tests raising coverage to 34%
+- Introduced Kafka event streaming between 10 payment services
+
+EDUCATION
+B.E. in Information Technology | BITS Pilani | 2023
+
+PROJECTS
+- Wrote JUnit and integration tests raising coverage to 30% (personal project)

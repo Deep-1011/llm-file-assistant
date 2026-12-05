@@ -1,23 +1,26 @@
 Dev Malhotra
-Frontend Engineer
+Backend Engineer
 Email: dev.malhotra@example.com | Phone: +91-90000-10010 | Location: Bengaluru
 
 SUMMARY
-Frontend Engineer with 6 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
+Backend Engineer with 7 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
 
 SKILLS
-JavaScript, TypeScript, React, Redux, HTML, CSS, GraphQL, Storybook, Jest
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, GraphQL, Kubernetes, AWS
 
 EXPERIENCE
-Senior Frontend Engineer | Lumen Data | 2023 - Present
-- Built a React and TypeScript design system used by 9 product teams
-- Shipped server-side rendering with Next.js for 5M monthly users
-Frontend Engineer | Helix Softworks | 2020 - 2023
-- Improved Lighthouse performance score by 28% through code splitting
-- Built a React and TypeScript design system used by 14 product teams
+Senior Backend Engineer | Lumen Data | 2023 - Present
+- Designed REST APIs serving 7M requests/day with FastAPI and PostgreSQL
+- Owned CI/CD with GitHub Actions and Docker for 7 microservices
+Backend Engineer | Helix Softworks | 2020 - 2023
+- Cut p95 latency by 28% by adding Redis caching and query optimisation
+- Designed REST APIs serving 9M requests/day with FastAPI and PostgreSQL
+Backend Engineer | Quantix Systems | 2019 - 2020
+- Designed REST APIs serving 8M requests/day with FastAPI and PostgreSQL
+- Built asynchronous job pipelines with Celery and RabbitMQ
 
 EDUCATION
-MCA | Delhi Technological University | 2020
+MCA | National Institute of Technology, Trichy | 2019
 
 PROJECTS
-- Improved Lighthouse performance score by 30% through code splitting (personal project)
+- Cut p95 latency by 30% by adding Redis caching and query optimisation (personal project)

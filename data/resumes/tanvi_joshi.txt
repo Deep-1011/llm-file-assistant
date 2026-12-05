@@ -1,0 +1,26 @@
+Tanvi Joshi
+Data Engineer
+Email: tanvi.joshi@example.com | Phone: +91-90000-10055 | Location: Gurugram
+
+SUMMARY
+Data Engineer with 6 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, AWS, Hadoop, Kafka
+
+EXPERIENCE
+Senior Data Engineer | Kite Commerce | 2024 - Present
+- Reduced pipeline cost by 56% by moving batch jobs to incremental dbt models
+- Orchestrated 10 Airflow DAGs feeding a Snowflake warehouse
+Data Engineer | Nimbus Labs | 2022 - 2024
+- Streamed clickstream events through Kafka into BigQuery
+- Reduced pipeline cost by 47% by moving batch jobs to incremental dbt models
+Data Engineer | Vertex Cloud | 2020 - 2022
+- Built Spark ETL pipelines processing 2 TB of data daily
+- Orchestrated 6 Airflow DAGs feeding a Snowflake warehouse
+
+EDUCATION
+MCA | Manipal Institute of Technology | 2019
+
+PROJECTS
+- Orchestrated 4 Airflow DAGs feeding a Snowflake warehouse (personal project)

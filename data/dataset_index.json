@@ -110,6 +110,204 @@
   {
     "file": "karan_mehta.txt",
     "name": "Karan Mehta",
+    "role": "backend_python",
+    "years": 1,
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "pytest",
+      "Celery",
+      "Kubernetes"
+    ]
+  },
+  {
+    "file": "meera_das.txt",
+    "name": "Meera Das",
+    "role": "backend_python",
+    "years": 2,
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "Kafka",
+      "GraphQL"
+    ]
+  },
+  {
+    "file": "arjun_iyer.txt",
+    "name": "Arjun Iyer",
+    "role": "backend_python",
+    "years": 4,
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "Celery",
+      "AWS"
+    ]
+  },
+  {
+    "file": "ishita_rao.txt",
+    "name": "Ishita Rao",
+    "role": "backend_python",
+    "years": 4,
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "Celery",
+      "pytest"
+    ]
+  },
+  {
+    "file": "dev_malhotra.txt",
+    "name": "Dev Malhotra",
+    "role": "backend_python",
+    "years": 7,
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "GraphQL",
+      "Kubernetes",
+      "AWS"
+    ]
+  },
+  {
+    "file": "kavya_gupta.txt",
+    "name": "Kavya Gupta",
+    "role": "backend_python",
+    "years": 10,
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "GraphQL",
+      "Celery",
+      "AWS"
+    ]
+  },
+  {
+    "file": "rahul_bose.txt",
+    "name": "Rahul Bose",
+    "role": "backend_python",
+    "years": 2,
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "Kafka",
+      "AWS"
+    ]
+  },
+  {
+    "file": "nisha_verma.txt",
+    "name": "Nisha Verma",
+    "role": "backend_python",
+    "years": 3,
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "pytest",
+      "GraphQL",
+      "Celery"
+    ]
+  },
+  {
+    "file": "aditya_joshi.txt",
+    "name": "Aditya Joshi",
+    "role": "backend_python",
+    "years": 5,
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "pytest",
+      "AWS",
+      "Kubernetes"
+    ]
+  },
+  {
+    "file": "pooja_chopra.txt",
+    "name": "Pooja Chopra",
+    "role": "backend_python",
+    "years": 6,
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "GraphQL"
+    ]
+  },
+  {
+    "file": "siddharth_reddy.txt",
+    "name": "Siddharth Reddy",
+    "role": "backend_python",
+    "years": 9,
+    "skills": [
+      "Python",
+      "Django",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs",
+      "Redis",
+      "Docker",
+      "GraphQL",
+      "pytest",
+      "AWS"
+    ]
+  },
+  {
+    "file": "riya_menon.txt",
+    "name": "Riya Menon",
     "role": "frontend_react",
     "years": 1,
     "skills": [
@@ -121,12 +319,12 @@
       "CSS",
       "Webpack",
       "Next.js",
-      "Storybook"
+      "Tailwind CSS"
     ]
   },
   {
-    "file": "meera_das.txt",
-    "name": "Meera Das",
+    "file": "manish_sharma.txt",
+    "name": "Manish Sharma",
     "role": "frontend_react",
     "years": 2,
     "skills": [
@@ -136,50 +334,16 @@
       "Redux",
       "HTML",
       "CSS",
-      "Storybook",
       "Tailwind CSS",
-      "GraphQL"
+      "Webpack",
+      "Storybook"
     ]
   },
   {
-    "file": "arjun_iyer.txt",
-    "name": "Arjun Iyer",
+    "file": "tanvi_kapoor.txt",
+    "name": "Tanvi Kapoor",
     "role": "frontend_react",
     "years": 3,
-    "skills": [
-      "JavaScript",
-      "TypeScript",
-      "React",
-      "Redux",
-      "HTML",
-      "CSS",
-      "Storybook",
-      "Next.js",
-      "Jest"
-    ]
-  },
-  {
-    "file": "ishita_rao.txt",
-    "name": "Ishita Rao",
-    "role": "frontend_react",
-    "years": 5,
-    "skills": [
-      "JavaScript",
-      "TypeScript",
-      "React",
-      "Redux",
-      "HTML",
-      "CSS",
-      "Storybook",
-      "Next.js",
-      "Webpack"
-    ]
-  },
-  {
-    "file": "dev_malhotra.txt",
-    "name": "Dev Malhotra",
-    "role": "frontend_react",
-    "years": 6,
     "skills": [
       "JavaScript",
       "TypeScript",
@@ -193,8 +357,42 @@
     ]
   },
   {
-    "file": "kavya_gupta.txt",
-    "name": "Kavya Gupta",
+    "file": "nikhil_kulkarni.txt",
+    "name": "Nikhil Kulkarni",
+    "role": "frontend_react",
+    "years": 5,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "Webpack",
+      "Jest",
+      "Next.js"
+    ]
+  },
+  {
+    "file": "shreya_nair.txt",
+    "name": "Shreya Nair",
+    "role": "frontend_react",
+    "years": 6,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "Next.js",
+      "Tailwind CSS",
+      "Jest"
+    ]
+  },
+  {
+    "file": "varun_patel.txt",
+    "name": "Varun Patel",
     "role": "frontend_react",
     "years": 8,
     "skills": [
@@ -204,14 +402,201 @@
       "Redux",
       "HTML",
       "CSS",
-      "Next.js",
-      "Webpack",
-      "Storybook"
+      "GraphQL",
+      "Jest",
+      "Tailwind CSS"
     ]
   },
   {
-    "file": "rahul_bose.txt",
-    "name": "Rahul Bose",
+    "file": "divya_pillai.txt",
+    "name": "Divya Pillai",
+    "role": "frontend_react",
+    "years": 1,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "Jest",
+      "Storybook",
+      "Next.js"
+    ]
+  },
+  {
+    "file": "amit_mehta.txt",
+    "name": "Amit Mehta",
+    "role": "frontend_react",
+    "years": 2,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "Jest",
+      "Tailwind CSS",
+      "Next.js"
+    ]
+  },
+  {
+    "file": "neha_das.txt",
+    "name": "Neha Das",
+    "role": "frontend_react",
+    "years": 4,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "Webpack",
+      "Next.js",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "file": "harsh_iyer.txt",
+    "name": "Harsh Iyer",
+    "role": "frontend_react",
+    "years": 4,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "GraphQL",
+      "Storybook",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "file": "simran_rao.txt",
+    "name": "Simran Rao",
+    "role": "frontend_react",
+    "years": 7,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "Webpack",
+      "Next.js",
+      "Jest"
+    ]
+  },
+  {
+    "file": "yash_malhotra.txt",
+    "name": "Yash Malhotra",
+    "role": "frontend_react",
+    "years": 10,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "Storybook",
+      "Jest",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "file": "aditi_gupta.txt",
+    "name": "Aditi Gupta",
+    "role": "frontend_react",
+    "years": 2,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "Jest",
+      "Next.js",
+      "GraphQL"
+    ]
+  },
+  {
+    "file": "kunal_bose.txt",
+    "name": "Kunal Bose",
+    "role": "frontend_react",
+    "years": 3,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "Storybook",
+      "Jest",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "file": "lavanya_verma.txt",
+    "name": "Lavanya Verma",
+    "role": "frontend_react",
+    "years": 5,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "GraphQL",
+      "Next.js",
+      "Jest"
+    ]
+  },
+  {
+    "file": "mohit_joshi.txt",
+    "name": "Mohit Joshi",
+    "role": "frontend_react",
+    "years": 6,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "GraphQL",
+      "Tailwind CSS",
+      "Webpack"
+    ]
+  },
+  {
+    "file": "sakshi_chopra.txt",
+    "name": "Sakshi Chopra",
+    "role": "frontend_react",
+    "years": 9,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "Storybook",
+      "Webpack"
+    ]
+  },
+  {
+    "file": "gaurav_reddy.txt",
+    "name": "Gaurav Reddy",
     "role": "ml_engineer",
     "years": 1,
     "skills": [
@@ -221,14 +606,14 @@
       "scikit-learn",
       "Pandas",
       "NLP",
-      "LangChain",
       "Hugging Face",
-      "Docker"
+      "LangChain",
+      "LLMs"
     ]
   },
   {
-    "file": "nisha_verma.txt",
-    "name": "Nisha Verma",
+    "file": "pallavi_menon.txt",
+    "name": "Pallavi Menon",
     "role": "ml_engineer",
     "years": 2,
     "skills": [
@@ -238,14 +623,14 @@
       "scikit-learn",
       "Pandas",
       "NLP",
-      "MLflow",
+      "LLMs",
       "Docker",
-      "LangChain"
+      "AWS SageMaker"
     ]
   },
   {
-    "file": "aditya_joshi.txt",
-    "name": "Aditya Joshi",
+    "file": "aarav_verma.txt",
+    "name": "Aarav Verma",
     "role": "ml_engineer",
     "years": 3,
     "skills": [
@@ -256,13 +641,200 @@
       "Pandas",
       "NLP",
       "AWS SageMaker",
-      "MLflow",
+      "LangChain",
+      "Docker"
+    ]
+  },
+  {
+    "file": "priya_joshi.txt",
+    "name": "Priya Joshi",
+    "role": "ml_engineer",
+    "years": 5,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NLP",
+      "LangChain",
+      "Docker",
+      "AWS SageMaker"
+    ]
+  },
+  {
+    "file": "rohan_chopra.txt",
+    "name": "Rohan Chopra",
+    "role": "ml_engineer",
+    "years": 6,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NLP",
+      "Docker",
+      "TensorFlow",
       "LangChain"
     ]
   },
   {
-    "file": "pooja_chopra.txt",
-    "name": "Pooja Chopra",
+    "file": "sneha_reddy.txt",
+    "name": "Sneha Reddy",
+    "role": "ml_engineer",
+    "years": 8,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NLP",
+      "AWS SageMaker",
+      "MLflow",
+      "Hugging Face"
+    ]
+  },
+  {
+    "file": "vikram_menon.txt",
+    "name": "Vikram Menon",
+    "role": "ml_engineer",
+    "years": 1,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NLP",
+      "Docker",
+      "AWS SageMaker",
+      "Hugging Face"
+    ]
+  },
+  {
+    "file": "ananya_sharma.txt",
+    "name": "Ananya Sharma",
+    "role": "ml_engineer",
+    "years": 2,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NLP",
+      "TensorFlow",
+      "Docker",
+      "MLflow"
+    ]
+  },
+  {
+    "file": "karan_kapoor.txt",
+    "name": "Karan Kapoor",
+    "role": "ml_engineer",
+    "years": 4,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NLP",
+      "MLflow",
+      "Hugging Face",
+      "LLMs"
+    ]
+  },
+  {
+    "file": "meera_kulkarni.txt",
+    "name": "Meera Kulkarni",
+    "role": "ml_engineer",
+    "years": 4,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NLP",
+      "Hugging Face",
+      "TensorFlow",
+      "Docker"
+    ]
+  },
+  {
+    "file": "arjun_nair.txt",
+    "name": "Arjun Nair",
+    "role": "ml_engineer",
+    "years": 7,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NLP",
+      "Docker",
+      "AWS SageMaker",
+      "LangChain"
+    ]
+  },
+  {
+    "file": "ishita_patel.txt",
+    "name": "Ishita Patel",
+    "role": "ml_engineer",
+    "years": 10,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NLP",
+      "LLMs",
+      "Docker",
+      "LangChain"
+    ]
+  },
+  {
+    "file": "dev_pillai.txt",
+    "name": "Dev Pillai",
+    "role": "ml_engineer",
+    "years": 2,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NLP",
+      "AWS SageMaker",
+      "TensorFlow",
+      "LLMs"
+    ]
+  },
+  {
+    "file": "kavya_mehta.txt",
+    "name": "Kavya Mehta",
+    "role": "ml_engineer",
+    "years": 3,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NLP",
+      "Hugging Face",
+      "Docker",
+      "AWS SageMaker"
+    ]
+  },
+  {
+    "file": "rahul_das.txt",
+    "name": "Rahul Das",
     "role": "ml_engineer",
     "years": 5,
     "skills": [
@@ -273,13 +845,13 @@
       "Pandas",
       "NLP",
       "MLflow",
-      "TensorFlow",
-      "LLMs"
+      "Hugging Face",
+      "AWS SageMaker"
     ]
   },
   {
-    "file": "siddharth_reddy.txt",
-    "name": "Siddharth Reddy",
+    "file": "nisha_iyer.txt",
+    "name": "Nisha Iyer",
     "role": "ml_engineer",
     "years": 6,
     "skills": [
@@ -289,16 +861,16 @@
       "scikit-learn",
       "Pandas",
       "NLP",
+      "LLMs",
       "AWS SageMaker",
-      "LangChain",
       "Hugging Face"
     ]
   },
   {
-    "file": "riya_menon.txt",
-    "name": "Riya Menon",
+    "file": "aditya_rao.txt",
+    "name": "Aditya Rao",
     "role": "ml_engineer",
-    "years": 8,
+    "years": 9,
     "skills": [
       "Python",
       "Machine Learning",
@@ -306,14 +878,14 @@
       "scikit-learn",
       "Pandas",
       "NLP",
-      "Hugging Face",
-      "Docker",
-      "LangChain"
+      "TensorFlow",
+      "LangChain",
+      "LLMs"
     ]
   },
   {
-    "file": "manish_sharma.txt",
-    "name": "Manish Sharma",
+    "file": "pooja_malhotra.txt",
+    "name": "Pooja Malhotra",
     "role": "data_engineer",
     "years": 1,
     "skills": [
@@ -323,14 +895,14 @@
       "Airflow",
       "ETL",
       "Data Warehousing",
-      "BigQuery",
-      "Kafka",
-      "dbt"
+      "Snowflake",
+      "dbt",
+      "BigQuery"
     ]
   },
   {
-    "file": "tanvi_kapoor.txt",
-    "name": "Tanvi Kapoor",
+    "file": "siddharth_gupta.txt",
+    "name": "Siddharth Gupta",
     "role": "data_engineer",
     "years": 2,
     "skills": [
@@ -340,16 +912,50 @@
       "Airflow",
       "ETL",
       "Data Warehousing",
+      "AWS",
+      "Kafka",
+      "Hadoop"
+    ]
+  },
+  {
+    "file": "riya_bose.txt",
+    "name": "Riya Bose",
+    "role": "data_engineer",
+    "years": 3,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "Hadoop",
       "dbt",
+      "Kafka"
+    ]
+  },
+  {
+    "file": "manish_verma.txt",
+    "name": "Manish Verma",
+    "role": "data_engineer",
+    "years": 5,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "Kafka",
       "BigQuery",
       "Hadoop"
     ]
   },
   {
-    "file": "nikhil_kulkarni.txt",
-    "name": "Nikhil Kulkarni",
+    "file": "tanvi_joshi.txt",
+    "name": "Tanvi Joshi",
     "role": "data_engineer",
-    "years": 3,
+    "years": 6,
     "skills": [
       "Python",
       "SQL",
@@ -359,12 +965,165 @@
       "Data Warehousing",
       "AWS",
       "Hadoop",
+      "Kafka"
+    ]
+  },
+  {
+    "file": "nikhil_chopra.txt",
+    "name": "Nikhil Chopra",
+    "role": "data_engineer",
+    "years": 8,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "dbt",
+      "Hadoop",
+      "BigQuery"
+    ]
+  },
+  {
+    "file": "shreya_reddy.txt",
+    "name": "Shreya Reddy",
+    "role": "data_engineer",
+    "years": 1,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "Kafka",
+      "dbt",
+      "BigQuery"
+    ]
+  },
+  {
+    "file": "varun_menon.txt",
+    "name": "Varun Menon",
+    "role": "data_engineer",
+    "years": 2,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "Hadoop",
+      "dbt",
       "Snowflake"
     ]
   },
   {
-    "file": "shreya_nair.txt",
-    "name": "Shreya Nair",
+    "file": "divya_sharma.txt",
+    "name": "Divya Sharma",
+    "role": "data_engineer",
+    "years": 4,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "Hadoop",
+      "AWS",
+      "Snowflake"
+    ]
+  },
+  {
+    "file": "amit_kapoor.txt",
+    "name": "Amit Kapoor",
+    "role": "data_engineer",
+    "years": 4,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "dbt",
+      "Kafka",
+      "Snowflake"
+    ]
+  },
+  {
+    "file": "neha_kulkarni.txt",
+    "name": "Neha Kulkarni",
+    "role": "data_engineer",
+    "years": 7,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "Snowflake",
+      "Hadoop",
+      "Kafka"
+    ]
+  },
+  {
+    "file": "harsh_nair.txt",
+    "name": "Harsh Nair",
+    "role": "data_engineer",
+    "years": 10,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "Hadoop",
+      "Snowflake",
+      "dbt"
+    ]
+  },
+  {
+    "file": "simran_patel.txt",
+    "name": "Simran Patel",
+    "role": "data_engineer",
+    "years": 2,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "Hadoop",
+      "AWS",
+      "Snowflake"
+    ]
+  },
+  {
+    "file": "yash_pillai.txt",
+    "name": "Yash Pillai",
+    "role": "data_engineer",
+    "years": 3,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "BigQuery",
+      "AWS",
+      "dbt"
+    ]
+  },
+  {
+    "file": "aditi_mehta.txt",
+    "name": "Aditi Mehta",
     "role": "data_engineer",
     "years": 5,
     "skills": [
@@ -374,14 +1133,14 @@
       "Airflow",
       "ETL",
       "Data Warehousing",
-      "BigQuery",
-      "Snowflake",
+      "Hadoop",
+      "AWS",
       "Kafka"
     ]
   },
   {
-    "file": "varun_patel.txt",
-    "name": "Varun Patel",
+    "file": "kunal_das.txt",
+    "name": "Kunal Das",
     "role": "data_engineer",
     "years": 6,
     "skills": [
@@ -392,15 +1151,15 @@
       "ETL",
       "Data Warehousing",
       "Kafka",
-      "dbt",
-      "Snowflake"
+      "AWS",
+      "dbt"
     ]
   },
   {
-    "file": "divya_pillai.txt",
-    "name": "Divya Pillai",
+    "file": "lavanya_iyer.txt",
+    "name": "Lavanya Iyer",
     "role": "data_engineer",
-    "years": 8,
+    "years": 9,
     "skills": [
       "Python",
       "SQL",
@@ -408,14 +1167,14 @@
       "Airflow",
       "ETL",
       "Data Warehousing",
-      "AWS",
-      "Snowflake",
-      "dbt"
+      "dbt",
+      "Hadoop",
+      "AWS"
     ]
   },
   {
-    "file": "amit_mehta.txt",
-    "name": "Amit Mehta",
+    "file": "mohit_rao.txt",
+    "name": "Mohit Rao",
     "role": "devops",
     "years": 1,
     "skills": [
@@ -425,16 +1184,33 @@
       "Terraform",
       "CI/CD",
       "Linux",
-      "Grafana",
+      "Jenkins",
       "Python",
+      "Helm"
+    ]
+  },
+  {
+    "file": "sakshi_malhotra.txt",
+    "name": "Sakshi Malhotra",
+    "role": "devops",
+    "years": 2,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Grafana",
+      "Jenkins",
       "Prometheus"
     ]
   },
   {
-    "file": "neha_das.txt",
-    "name": "Neha Das",
+    "file": "gaurav_gupta.txt",
+    "name": "Gaurav Gupta",
     "role": "devops",
-    "years": 2,
+    "years": 3,
     "skills": [
       "AWS",
       "Kubernetes",
@@ -448,25 +1224,8 @@
     ]
   },
   {
-    "file": "harsh_iyer.txt",
-    "name": "Harsh Iyer",
-    "role": "devops",
-    "years": 3,
-    "skills": [
-      "AWS",
-      "Kubernetes",
-      "Docker",
-      "Terraform",
-      "CI/CD",
-      "Linux",
-      "Helm",
-      "Prometheus",
-      "Ansible"
-    ]
-  },
-  {
-    "file": "simran_rao.txt",
-    "name": "Simran Rao",
+    "file": "pallavi_bose.txt",
+    "name": "Pallavi Bose",
     "role": "devops",
     "years": 5,
     "skills": [
@@ -476,14 +1235,14 @@
       "Terraform",
       "CI/CD",
       "Linux",
+      "Python",
       "Jenkins",
-      "Grafana",
       "Ansible"
     ]
   },
   {
-    "file": "yash_malhotra.txt",
-    "name": "Yash Malhotra",
+    "file": "aarav_iyer.txt",
+    "name": "Aarav Iyer",
     "role": "devops",
     "years": 6,
     "skills": [
@@ -493,14 +1252,14 @@
       "Terraform",
       "CI/CD",
       "Linux",
-      "Helm",
-      "Prometheus",
+      "Ansible",
+      "Jenkins",
       "Grafana"
     ]
   },
   {
-    "file": "aditi_gupta.txt",
-    "name": "Aditi Gupta",
+    "file": "priya_rao.txt",
+    "name": "Priya Rao",
     "role": "devops",
     "years": 8,
     "skills": [
@@ -510,14 +1269,201 @@
       "Terraform",
       "CI/CD",
       "Linux",
+      "Prometheus",
+      "Jenkins",
+      "Grafana"
+    ]
+  },
+  {
+    "file": "rohan_malhotra.txt",
+    "name": "Rohan Malhotra",
+    "role": "devops",
+    "years": 1,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Prometheus",
       "Python",
+      "Grafana"
+    ]
+  },
+  {
+    "file": "sneha_gupta.txt",
+    "name": "Sneha Gupta",
+    "role": "devops",
+    "years": 2,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Helm",
+      "Ansible",
+      "Jenkins"
+    ]
+  },
+  {
+    "file": "vikram_bose.txt",
+    "name": "Vikram Bose",
+    "role": "devops",
+    "years": 4,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Python",
+      "Prometheus",
+      "Jenkins"
+    ]
+  },
+  {
+    "file": "ananya_verma.txt",
+    "name": "Ananya Verma",
+    "role": "devops",
+    "years": 4,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Helm",
       "Grafana",
       "Ansible"
     ]
   },
   {
-    "file": "kunal_bose.txt",
-    "name": "Kunal Bose",
+    "file": "karan_joshi.txt",
+    "name": "Karan Joshi",
+    "role": "devops",
+    "years": 7,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Ansible",
+      "Helm",
+      "Python"
+    ]
+  },
+  {
+    "file": "meera_chopra.txt",
+    "name": "Meera Chopra",
+    "role": "devops",
+    "years": 10,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Jenkins",
+      "Ansible",
+      "Python"
+    ]
+  },
+  {
+    "file": "arjun_reddy.txt",
+    "name": "Arjun Reddy",
+    "role": "devops",
+    "years": 2,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Ansible",
+      "Helm",
+      "Grafana"
+    ]
+  },
+  {
+    "file": "ishita_menon.txt",
+    "name": "Ishita Menon",
+    "role": "devops",
+    "years": 3,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Ansible",
+      "Jenkins",
+      "Grafana"
+    ]
+  },
+  {
+    "file": "dev_sharma.txt",
+    "name": "Dev Sharma",
+    "role": "devops",
+    "years": 5,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Grafana",
+      "Jenkins",
+      "Ansible"
+    ]
+  },
+  {
+    "file": "kavya_kapoor.txt",
+    "name": "Kavya Kapoor",
+    "role": "devops",
+    "years": 6,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Prometheus",
+      "Helm",
+      "Python"
+    ]
+  },
+  {
+    "file": "rahul_kulkarni.txt",
+    "name": "Rahul Kulkarni",
+    "role": "devops",
+    "years": 9,
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Prometheus",
+      "Jenkins",
+      "Ansible"
+    ]
+  },
+  {
+    "file": "nisha_nair.txt",
+    "name": "Nisha Nair",
     "role": "java_backend",
     "years": 1,
     "skills": [
@@ -527,14 +1473,14 @@
       "MySQL",
       "REST APIs",
       "Hibernate",
-      "JUnit",
-      "Kubernetes",
+      "AWS",
+      "Docker",
       "Kafka"
     ]
   },
   {
-    "file": "lavanya_verma.txt",
-    "name": "Lavanya Verma",
+    "file": "aditya_patel.txt",
+    "name": "Aditya Patel",
     "role": "java_backend",
     "years": 2,
     "skills": [
@@ -544,14 +1490,14 @@
       "MySQL",
       "REST APIs",
       "Hibernate",
-      "AWS",
-      "Redis",
-      "JUnit"
+      "JUnit",
+      "Kubernetes",
+      "Docker"
     ]
   },
   {
-    "file": "mohit_joshi.txt",
-    "name": "Mohit Joshi",
+    "file": "pooja_pillai.txt",
+    "name": "Pooja Pillai",
     "role": "java_backend",
     "years": 3,
     "skills": [
@@ -561,14 +1507,14 @@
       "MySQL",
       "REST APIs",
       "Hibernate",
-      "Docker",
-      "Kafka",
-      "JUnit"
+      "JUnit",
+      "AWS",
+      "Redis"
     ]
   },
   {
-    "file": "sakshi_chopra.txt",
-    "name": "Sakshi Chopra",
+    "file": "siddharth_mehta.txt",
+    "name": "Siddharth Mehta",
     "role": "java_backend",
     "years": 5,
     "skills": [
@@ -578,14 +1524,14 @@
       "MySQL",
       "REST APIs",
       "Hibernate",
-      "JUnit",
       "Kafka",
-      "Docker"
+      "Redis",
+      "JUnit"
     ]
   },
   {
-    "file": "gaurav_reddy.txt",
-    "name": "Gaurav Reddy",
+    "file": "riya_das.txt",
+    "name": "Riya Das",
     "role": "java_backend",
     "years": 6,
     "skills": [
@@ -596,13 +1542,13 @@
       "REST APIs",
       "Hibernate",
       "JUnit",
-      "AWS",
-      "Redis"
+      "Docker",
+      "AWS"
     ]
   },
   {
-    "file": "pallavi_menon.txt",
-    "name": "Pallavi Menon",
+    "file": "manish_iyer.txt",
+    "name": "Manish Iyer",
     "role": "java_backend",
     "years": 8,
     "skills": [
@@ -612,9 +1558,196 @@
       "MySQL",
       "REST APIs",
       "Hibernate",
-      "AWS",
+      "Kafka",
+      "Redis",
+      "Docker"
+    ]
+  },
+  {
+    "file": "tanvi_rao.txt",
+    "name": "Tanvi Rao",
+    "role": "java_backend",
+    "years": 1,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST APIs",
+      "Hibernate",
       "Kubernetes",
+      "Kafka",
       "Redis"
+    ]
+  },
+  {
+    "file": "nikhil_malhotra.txt",
+    "name": "Nikhil Malhotra",
+    "role": "java_backend",
+    "years": 2,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST APIs",
+      "Hibernate",
+      "Kubernetes",
+      "JUnit",
+      "Kafka"
+    ]
+  },
+  {
+    "file": "shreya_gupta.txt",
+    "name": "Shreya Gupta",
+    "role": "java_backend",
+    "years": 4,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST APIs",
+      "Hibernate",
+      "Docker",
+      "Kubernetes",
+      "AWS"
+    ]
+  },
+  {
+    "file": "varun_bose.txt",
+    "name": "Varun Bose",
+    "role": "java_backend",
+    "years": 4,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST APIs",
+      "Hibernate",
+      "Kafka",
+      "JUnit",
+      "Redis"
+    ]
+  },
+  {
+    "file": "divya_verma.txt",
+    "name": "Divya Verma",
+    "role": "java_backend",
+    "years": 7,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST APIs",
+      "Hibernate",
+      "Kubernetes",
+      "Redis",
+      "AWS"
+    ]
+  },
+  {
+    "file": "amit_joshi.txt",
+    "name": "Amit Joshi",
+    "role": "java_backend",
+    "years": 10,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST APIs",
+      "Hibernate",
+      "Docker",
+      "JUnit",
+      "Kubernetes"
+    ]
+  },
+  {
+    "file": "neha_chopra.txt",
+    "name": "Neha Chopra",
+    "role": "java_backend",
+    "years": 2,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST APIs",
+      "Hibernate",
+      "JUnit",
+      "Docker",
+      "Kafka"
+    ]
+  },
+  {
+    "file": "harsh_reddy.txt",
+    "name": "Harsh Reddy",
+    "role": "java_backend",
+    "years": 3,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST APIs",
+      "Hibernate",
+      "Kafka",
+      "Docker",
+      "AWS"
+    ]
+  },
+  {
+    "file": "simran_menon.txt",
+    "name": "Simran Menon",
+    "role": "java_backend",
+    "years": 5,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST APIs",
+      "Hibernate",
+      "AWS",
+      "JUnit",
+      "Kubernetes"
+    ]
+  },
+  {
+    "file": "yash_sharma.txt",
+    "name": "Yash Sharma",
+    "role": "java_backend",
+    "years": 6,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST APIs",
+      "Hibernate",
+      "Redis",
+      "Kafka",
+      "AWS"
+    ]
+  },
+  {
+    "file": "aditi_kapoor.txt",
+    "name": "Aditi Kapoor",
+    "role": "java_backend",
+    "years": 9,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST APIs",
+      "Hibernate",
+      "Kafka",
+      "Docker",
+      "AWS"
     ]
   }
 ]

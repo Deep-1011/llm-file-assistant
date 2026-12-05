@@ -1,0 +1,23 @@
+Priya Joshi
+Machine Learning Engineer
+Email: priya.joshi@example.com | Phone: +91-90000-10037 | Location: Hyderabad
+
+SUMMARY
+Machine Learning Engineer with 5 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, LangChain, Docker, AWS SageMaker
+
+EXPERIENCE
+Senior Machine Learning Engineer | BluePeak Tech | 2023 - Present
+- Trained and deployed NLP models with PyTorch and Hugging Face for 2M documents
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+Machine Learning Engineer | Helix Softworks | 2021 - 2023
+- Set up MLflow experiment tracking and model registry for 14 data scientists
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+
+EDUCATION
+B.Sc in Statistics | BITS Pilani | 2020
+
+PROJECTS
+- Trained and deployed NLP models with PyTorch and Hugging Face for 2M documents (personal project)

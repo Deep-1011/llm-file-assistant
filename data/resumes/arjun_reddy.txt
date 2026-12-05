@@ -1,0 +1,20 @@
+Arjun Reddy
+DevOps Engineer
+Email: arjun.reddy@example.com | Phone: +91-90000-10080 | Location: Chennai
+
+SUMMARY
+DevOps Engineer with 2 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Ansible, Helm, Grafana
+
+EXPERIENCE
+DevOps Engineer | BluePeak Tech | 2024 - Present
+- Automated server provisioning with Ansible across 900 Linux hosts
+- Cut deployment time by 57% with Jenkins and GitHub Actions pipelines
+
+EDUCATION
+M.Tech in Computer Science | Pune Institute of Computer Technology | 2024
+
+PROJECTS
+- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform (personal project)

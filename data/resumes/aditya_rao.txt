@@ -1,0 +1,29 @@
+Aditya Rao
+Machine Learning Engineer
+Email: aditya.rao@example.com | Phone: +91-90000-10050 | Location: Bengaluru
+
+SUMMARY
+Machine Learning Engineer with 9 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, TensorFlow, LangChain, LLMs
+
+EXPERIENCE
+Senior Machine Learning Engineer | Helix Softworks | 2024 - Present
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+- Set up MLflow experiment tracking and model registry for 7 data scientists
+Machine Learning Engineer | Lumen Data | 2022 - 2024
+- Trained and deployed NLP models with PyTorch and Hugging Face for 3M documents
+- Set up MLflow experiment tracking and model registry for 10 data scientists
+Machine Learning Engineer | Lumen Data | 2019 - 2022
+- Set up MLflow experiment tracking and model registry for 15 data scientists
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+Machine Learning Engineer | Lumen Data | 2017 - 2019
+- Improved fraud model recall by 48% using gradient boosting and feature engineering
+- Set up MLflow experiment tracking and model registry for 6 data scientists
+
+EDUCATION
+B.E. in Information Technology | VIT Vellore | 2017
+
+PROJECTS
+- Built an LLM-based retrieval pipeline with LangChain and a vector database (personal project)

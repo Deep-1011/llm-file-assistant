@@ -1,0 +1,26 @@
+Yash Sharma
+Java Developer
+Email: yash.sharma@example.com | Phone: +91-90000-10100 | Location: Bengaluru
+
+SUMMARY
+Java Developer with 6 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Redis, Kafka, AWS
+
+EXPERIENCE
+Senior Java Developer | Lumen Data | 2024 - Present
+- Developed Spring Boot microservices handling 6M transactions per day
+- Wrote JUnit and integration tests raising coverage to 51%
+Java Developer | Sparrow Fintech | 2021 - 2024
+- Wrote JUnit and integration tests raising coverage to 21%
+- Developed Spring Boot microservices handling 4M transactions per day
+Java Developer | Nimbus Labs | 2020 - 2021
+- Wrote JUnit and integration tests raising coverage to 44%
+- Introduced Kafka event streaming between 8 payment services
+
+EDUCATION
+M.Tech in Computer Science | Delhi Technological University | 2019
+
+PROJECTS
+- Developed Spring Boot microservices handling 2M transactions per day (personal project)

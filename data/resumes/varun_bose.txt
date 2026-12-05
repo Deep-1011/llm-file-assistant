@@ -1,0 +1,23 @@
+Varun Bose
+Java Developer
+Email: varun.bose@example.com | Phone: +91-90000-10094 | Location: Pune
+
+SUMMARY
+Java Developer with 4 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Kafka, JUnit, Redis
+
+EXPERIENCE
+Java Developer | Quantix Systems | 2023 - Present
+- Developed Spring Boot microservices handling 1M transactions per day
+- Improved MySQL query performance by 32% with indexing and Hibernate tuning
+Java Developer | Quantix Systems | 2022 - 2023
+- Developed Spring Boot microservices handling 6M transactions per day
+- Wrote JUnit and integration tests raising coverage to 60%
+
+EDUCATION
+MCA | Pune Institute of Computer Technology | 2021
+
+PROJECTS
+- Wrote JUnit and integration tests raising coverage to 30% (personal project)

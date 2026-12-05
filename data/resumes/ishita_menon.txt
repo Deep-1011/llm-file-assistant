@@ -1,0 +1,20 @@
+Ishita Menon
+DevOps Engineer
+Email: ishita.menon@example.com | Phone: +91-90000-10081 | Location: Bengaluru
+
+SUMMARY
+DevOps Engineer with 3 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Ansible, Jenkins, Grafana
+
+EXPERIENCE
+DevOps Engineer | Helix Softworks | 2023 - Present
+- Built Prometheus and Grafana monitoring with on-call alerting
+- Cut deployment time by 31% with Jenkins and GitHub Actions pipelines
+
+EDUCATION
+B.Tech in Computer Science | Delhi Technological University | 2023
+
+PROJECTS
+- Built Prometheus and Grafana monitoring with on-call alerting (personal project)

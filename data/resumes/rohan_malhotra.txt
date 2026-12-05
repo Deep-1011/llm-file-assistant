@@ -1,0 +1,20 @@
+Rohan Malhotra
+DevOps Engineer
+Email: rohan.malhotra@example.com | Phone: +91-90000-10074 | Location: Pune
+
+SUMMARY
+DevOps Engineer with 1 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Prometheus, Python, Grafana
+
+EXPERIENCE
+DevOps Engineer | Kite Commerce | 2025 - Present
+- Automated server provisioning with Ansible across 800 Linux hosts
+- Built Prometheus and Grafana monitoring with on-call alerting
+
+EDUCATION
+B.Sc in Statistics | Manipal Institute of Technology | 2024
+
+PROJECTS
+- Built Prometheus and Grafana monitoring with on-call alerting (personal project)

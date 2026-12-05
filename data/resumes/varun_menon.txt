@@ -1,0 +1,20 @@
+Varun Menon
+Data Engineer
+Email: varun.menon@example.com | Phone: +91-90000-10058 | Location: Mumbai
+
+SUMMARY
+Data Engineer with 2 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, Hadoop, dbt, Snowflake
+
+EXPERIENCE
+Data Engineer | Lumen Data | 2024 - Present
+- Orchestrated 15 Airflow DAGs feeding a Snowflake warehouse
+- Built Spark ETL pipelines processing 3 TB of data daily
+
+EDUCATION
+B.E. in Information Technology | Delhi Technological University | 2023
+
+PROJECTS
+- Reduced pipeline cost by 30% by moving batch jobs to incremental dbt models (personal project)

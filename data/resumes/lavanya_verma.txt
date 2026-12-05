@@ -1,20 +1,23 @@
 Lavanya Verma
-Java Developer
-Email: lavanya.verma@example.com | Phone: +91-90000-10031 | Location: Pune
+Frontend Engineer
+Email: lavanya.verma@example.com | Phone: +91-90000-10031 | Location: Chennai
 
 SUMMARY
-Java Developer with 2 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+Frontend Engineer with 5 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
 
 SKILLS
-Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, AWS, Redis, JUnit
+JavaScript, TypeScript, React, Redux, HTML, CSS, GraphQL, Next.js, Jest
 
 EXPERIENCE
-Java Developer | Quantix Systems | 2024 - Present
-- Developed Spring Boot microservices handling 2M transactions per day
-- Improved MySQL query performance by 31% with indexing and Hibernate tuning
+Senior Frontend Engineer | Kite Commerce | 2024 - Present
+- Migrated a legacy jQuery app to React with Redux Toolkit
+- Built a React and TypeScript design system used by 14 product teams
+Frontend Engineer | Sparrow Fintech | 2021 - 2024
+- Shipped server-side rendering with Next.js for 8M monthly users
+- Built a React and TypeScript design system used by 11 product teams
 
 EDUCATION
-B.E. in Information Technology | Manipal Institute of Technology | 2024
+B.Tech in Computer Science | Manipal Institute of Technology | 2020
 
 PROJECTS
-- Developed Spring Boot microservices handling 2M transactions per day (personal project)
+- Built a React and TypeScript design system used by 4 product teams (personal project)

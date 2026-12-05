@@ -1,0 +1,26 @@
+Kavya Kapoor
+DevOps Engineer
+Email: kavya.kapoor@example.com | Phone: +91-90000-10083 | Location: Mumbai
+
+SUMMARY
+DevOps Engineer with 6 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Prometheus, Helm, Python
+
+EXPERIENCE
+Senior DevOps Engineer | Quantix Systems | 2024 - Present
+- Cut deployment time by 24% with Jenkins and GitHub Actions pipelines
+- Built Prometheus and Grafana monitoring with on-call alerting
+DevOps Engineer | Sparrow Fintech | 2022 - 2024
+- Automated server provisioning with Ansible across 900 Linux hosts
+- Migrated 5 services to Kubernetes on AWS EKS using Helm and Terraform
+DevOps Engineer | Cedar Analytics | 2020 - 2022
+- Automated server provisioning with Ansible across 100 Linux hosts
+- Built Prometheus and Grafana monitoring with on-call alerting
+
+EDUCATION
+B.E. in Information Technology | Manipal Institute of Technology | 2020
+
+PROJECTS
+- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform (personal project)

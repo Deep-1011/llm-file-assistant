@@ -58,7 +58,7 @@ def test_parse_job_description():
 
 def test_index_has_all_resumes(collection):
     paths = {m["resume_path"] for m in collection.get(include=["metadatas"])["metadatas"]}
-    assert len(paths) == 36
+    assert len(paths) == 102
 
 
 def test_match_output_format_and_filter(collection):

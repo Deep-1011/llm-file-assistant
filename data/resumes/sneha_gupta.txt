@@ -1,0 +1,20 @@
+Sneha Gupta
+DevOps Engineer
+Email: sneha.gupta@example.com | Phone: +91-90000-10075 | Location: Gurugram
+
+SUMMARY
+DevOps Engineer with 2 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Helm, Ansible, Jenkins
+
+EXPERIENCE
+DevOps Engineer | Cedar Analytics | 2024 - Present
+- Automated server provisioning with Ansible across 600 Linux hosts
+- Migrated 12 services to Kubernetes on AWS EKS using Helm and Terraform
+
+EDUCATION
+B.Sc in Statistics | VIT Vellore | 2024
+
+PROJECTS
+- Cut deployment time by 30% with Jenkins and GitHub Actions pipelines (personal project)

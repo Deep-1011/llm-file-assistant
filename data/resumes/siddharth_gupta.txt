@@ -1,0 +1,20 @@
+Siddharth Gupta
+Data Engineer
+Email: siddharth.gupta@example.com | Phone: +91-90000-10052 | Location: Hyderabad
+
+SUMMARY
+Data Engineer with 2 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, AWS, Kafka, Hadoop
+
+EXPERIENCE
+Data Engineer | Lumen Data | 2024 - Present
+- Reduced pipeline cost by 51% by moving batch jobs to incremental dbt models
+- Streamed clickstream events through Kafka into BigQuery
+
+EDUCATION
+B.E. in Information Technology | BITS Pilani | 2024
+
+PROJECTS
+- Streamed clickstream events through Kafka into BigQuery (personal project)

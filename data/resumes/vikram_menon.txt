@@ -1,0 +1,20 @@
+Vikram Menon
+Machine Learning Engineer
+Email: vikram.menon@example.com | Phone: +91-90000-10040 | Location: Mumbai
+
+SUMMARY
+Machine Learning Engineer with 1 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, Docker, AWS SageMaker, Hugging Face
+
+EXPERIENCE
+Machine Learning Engineer | BluePeak Tech | 2025 - Present
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+- Improved fraud model recall by 54% using gradient boosting and feature engineering
+
+EDUCATION
+B.Tech in Computer Science | VIT Vellore | 2025
+
+PROJECTS
+- Set up MLflow experiment tracking and model registry for 4 data scientists (personal project)

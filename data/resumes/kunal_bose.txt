@@ -1,20 +1,23 @@
 Kunal Bose
-Java Developer
-Email: kunal.bose@example.com | Phone: +91-90000-10030 | Location: Gurugram
+Frontend Engineer
+Email: kunal.bose@example.com | Phone: +91-90000-10030 | Location: Hyderabad
 
 SUMMARY
-Java Developer with 1 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+Frontend Engineer with 3 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
 
 SKILLS
-Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, JUnit, Kubernetes, Kafka
+JavaScript, TypeScript, React, Redux, HTML, CSS, Storybook, Jest, Tailwind CSS
 
 EXPERIENCE
-Java Developer | Lumen Data | 2025 - Present
-- Introduced Kafka event streaming between 6 payment services
-- Developed Spring Boot microservices handling 2M transactions per day
+Frontend Engineer | Vertex Cloud | 2024 - Present
+- Improved Lighthouse performance score by 50% through code splitting
+- Built a React and TypeScript design system used by 9 product teams
+Frontend Engineer | Quantix Systems | 2023 - 2024
+- Migrated a legacy jQuery app to React with Redux Toolkit
+- Built a React and TypeScript design system used by 10 product teams
 
 EDUCATION
-B.Sc in Statistics | Delhi Technological University | 2025
+MCA | IIIT Hyderabad | 2023
 
 PROJECTS
-- Wrote JUnit and integration tests raising coverage to 30% (personal project)
+- Improved Lighthouse performance score by 30% through code splitting (personal project)

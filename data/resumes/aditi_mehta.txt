@@ -1,0 +1,23 @@
+Aditi Mehta
+Data Engineer
+Email: aditi.mehta@example.com | Phone: +91-90000-10065 | Location: Gurugram
+
+SUMMARY
+Data Engineer with 5 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, Hadoop, AWS, Kafka
+
+EXPERIENCE
+Senior Data Engineer | Cedar Analytics | 2023 - Present
+- Orchestrated 4 Airflow DAGs feeding a Snowflake warehouse
+- Reduced pipeline cost by 35% by moving batch jobs to incremental dbt models
+Data Engineer | Nimbus Labs | 2021 - 2023
+- Streamed clickstream events through Kafka into BigQuery
+- Reduced pipeline cost by 37% by moving batch jobs to incremental dbt models
+
+EDUCATION
+B.Sc in Statistics | VIT Vellore | 2020
+
+PROJECTS
+- Built Spark ETL pipelines processing 2 TB of data daily (personal project)

@@ -1,0 +1,20 @@
+Aarav Verma
+Machine Learning Engineer
+Email: aarav.verma@example.com | Phone: +91-90000-10036 | Location: Mumbai
+
+SUMMARY
+Machine Learning Engineer with 3 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, AWS SageMaker, LangChain, Docker
+
+EXPERIENCE
+Machine Learning Engineer | Lumen Data | 2023 - Present
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+- Set up MLflow experiment tracking and model registry for 15 data scientists
+
+EDUCATION
+B.E. in Information Technology | Delhi Technological University | 2022
+
+PROJECTS
+- Trained and deployed NLP models with PyTorch and Hugging Face for 2M documents (personal project)

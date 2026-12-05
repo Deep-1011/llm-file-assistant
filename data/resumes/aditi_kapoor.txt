@@ -1,0 +1,29 @@
+Aditi Kapoor
+Java Developer
+Email: aditi.kapoor@example.com | Phone: +91-90000-10101 | Location: Chennai
+
+SUMMARY
+Java Developer with 9 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Kafka, Docker, AWS
+
+EXPERIENCE
+Senior Java Developer | Vertex Cloud | 2023 - Present
+- Improved MySQL query performance by 48% with indexing and Hibernate tuning
+- Introduced Kafka event streaming between 4 payment services
+Java Developer | Quantix Systems | 2020 - 2023
+- Improved MySQL query performance by 17% with indexing and Hibernate tuning
+- Developed Spring Boot microservices handling 2M transactions per day
+Java Developer | Vertex Cloud | 2018 - 2020
+- Introduced Kafka event streaming between 5 payment services
+- Improved MySQL query performance by 50% with indexing and Hibernate tuning
+Java Developer | Kite Commerce | 2017 - 2018
+- Wrote JUnit and integration tests raising coverage to 26%
+- Improved MySQL query performance by 40% with indexing and Hibernate tuning
+
+EDUCATION
+MCA | Delhi Technological University | 2017
+
+PROJECTS
+- Wrote JUnit and integration tests raising coverage to 30% (personal project)

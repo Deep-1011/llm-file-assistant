@@ -1,0 +1,26 @@
+Riya Das
+Java Developer
+Email: riya.das@example.com | Phone: +91-90000-10089 | Location: Pune
+
+SUMMARY
+Java Developer with 6 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, JUnit, Docker, AWS
+
+EXPERIENCE
+Senior Java Developer | Kite Commerce | 2023 - Present
+- Developed Spring Boot microservices handling 4M transactions per day
+- Wrote JUnit and integration tests raising coverage to 30%
+Java Developer | Sparrow Fintech | 2021 - 2023
+- Wrote JUnit and integration tests raising coverage to 35%
+- Developed Spring Boot microservices handling 5M transactions per day
+Java Developer | Vertex Cloud | 2020 - 2021
+- Improved MySQL query performance by 47% with indexing and Hibernate tuning
+- Introduced Kafka event streaming between 15 payment services
+
+EDUCATION
+M.Tech in Computer Science | VIT Vellore | 2019
+
+PROJECTS
+- Wrote JUnit and integration tests raising coverage to 30% (personal project)

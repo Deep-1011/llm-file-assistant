@@ -1,29 +1,20 @@
 Divya Pillai
-Data Engineer
-Email: divya.pillai@example.com | Phone: +91-90000-10023 | Location: Mumbai
+Frontend Engineer
+Email: divya.pillai@example.com | Phone: +91-90000-10023 | Location: Pune
 
 SUMMARY
-Data Engineer with 8 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+Frontend Engineer with 1 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
 
 SKILLS
-Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, AWS, Snowflake, dbt
+JavaScript, TypeScript, React, Redux, HTML, CSS, Jest, Storybook, Next.js
 
 EXPERIENCE
-Senior Data Engineer | BluePeak Tech | 2023 - Present
-- Streamed clickstream events through Kafka into BigQuery
-- Built Spark ETL pipelines processing 7 TB of data daily
-Data Engineer | BluePeak Tech | 2021 - 2023
-- Streamed clickstream events through Kafka into BigQuery
-- Reduced pipeline cost by 23% by moving batch jobs to incremental dbt models
-Data Engineer | Lumen Data | 2019 - 2021
-- Reduced pipeline cost by 28% by moving batch jobs to incremental dbt models
-- Orchestrated 15 Airflow DAGs feeding a Snowflake warehouse
-Data Engineer | Orbitware | 2018 - 2019
-- Streamed clickstream events through Kafka into BigQuery
-- Orchestrated 8 Airflow DAGs feeding a Snowflake warehouse
+Frontend Engineer | Cedar Analytics | 2025 - Present
+- Improved Lighthouse performance score by 57% through code splitting
+- Built a React and TypeScript design system used by 14 product teams
 
 EDUCATION
-B.Tech in Computer Science | BITS Pilani | 2018
+MCA | Manipal Institute of Technology | 2024
 
 PROJECTS
-- Built Spark ETL pipelines processing 2 TB of data daily (personal project)
+- Built a React and TypeScript design system used by 4 product teams (personal project)

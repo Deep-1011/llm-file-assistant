@@ -1,4 +1,4 @@
-"""Generate a synthetic, reproducible resume dataset (36 resumes, 6 job descriptions).
+"""Generate a synthetic, reproducible resume dataset (102 resumes, 6 job descriptions).
 
 All people, companies and contact details are fictional.
 Run: python scripts/generate_dataset.py
@@ -81,14 +81,16 @@ ROLES = {
 
 # (role, years) distribution: 6 per role
 PLAN = []
+# 17 resumes per role x 6 roles = 102, so multi-round screening starts from 100+ resumes.
+YEARS = [1, 2, 3, 5, 6, 8, 1, 2, 4, 4, 7, 10, 2, 3, 5, 6, 9]
 for role in ROLES:
-    for years in [1, 2, 3, 5, 6, 8]:
+    for years in YEARS:
         PLAN.append((role, years))
 
 
 def make_resume(i, role_key, years):
     role = ROLES[role_key]
-    name = f"{FIRST[i % len(FIRST)]} {LAST[(i * 7) % len(LAST)]}"
+    name = f"{FIRST[i % len(FIRST)]} {LAST[(i // len(FIRST) + i * 7) % len(LAST)]}"
     skills = role["core"] + random.sample(role["extra"], k=3)
     jobs = []
     remaining = years

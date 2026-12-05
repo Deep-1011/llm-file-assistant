@@ -1,20 +1,23 @@
 Nisha Verma
-Machine Learning Engineer
-Email: nisha.verma@example.com | Phone: +91-90000-10013 | Location: Bengaluru
+Backend Engineer
+Email: nisha.verma@example.com | Phone: +91-90000-10013 | Location: Hyderabad
 
 SUMMARY
-Machine Learning Engineer with 2 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+Backend Engineer with 3 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
 
 SKILLS
-Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, MLflow, Docker, LangChain
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, pytest, GraphQL, Celery
 
 EXPERIENCE
-Machine Learning Engineer | Lumen Data | 2024 - Present
-- Built an LLM-based retrieval pipeline with LangChain and a vector database
-- Improved fraud model recall by 18% using gradient boosting and feature engineering
+Backend Engineer | BluePeak Tech | 2024 - Present
+- Designed REST APIs serving 3M requests/day with FastAPI and PostgreSQL
+- Built asynchronous job pipelines with Celery and RabbitMQ
+Backend Engineer | Orbitware | 2023 - 2024
+- Cut p95 latency by 38% by adding Redis caching and query optimisation
+- Designed REST APIs serving 1M requests/day with FastAPI and PostgreSQL
 
 EDUCATION
-B.Tech in Computer Science | VIT Vellore | 2023
+MCA | BITS Pilani | 2023
 
 PROJECTS
-- Built an LLM-based retrieval pipeline with LangChain and a vector database (personal project)
+- Owned CI/CD with GitHub Actions and Docker for 4 microservices (personal project)

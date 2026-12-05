@@ -1,0 +1,29 @@
+Rahul Kulkarni
+DevOps Engineer
+Email: rahul.kulkarni@example.com | Phone: +91-90000-10084 | Location: Pune
+
+SUMMARY
+DevOps Engineer with 9 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Prometheus, Jenkins, Ansible
+
+EXPERIENCE
+Senior DevOps Engineer | BluePeak Tech | 2024 - Present
+- Migrated 7 services to Kubernetes on AWS EKS using Helm and Terraform
+- Automated server provisioning with Ansible across 700 Linux hosts
+DevOps Engineer | Sparrow Fintech | 2021 - 2024
+- Built Prometheus and Grafana monitoring with on-call alerting
+- Cut deployment time by 58% with Jenkins and GitHub Actions pipelines
+DevOps Engineer | Orbitware | 2019 - 2021
+- Built Prometheus and Grafana monitoring with on-call alerting
+- Migrated 14 services to Kubernetes on AWS EKS using Helm and Terraform
+DevOps Engineer | Lumen Data | 2017 - 2019
+- Migrated 14 services to Kubernetes on AWS EKS using Helm and Terraform
+- Cut deployment time by 42% with Jenkins and GitHub Actions pipelines
+
+EDUCATION
+B.Sc in Statistics | VIT Vellore | 2017
+
+PROJECTS
+- Cut deployment time by 30% with Jenkins and GitHub Actions pipelines (personal project)

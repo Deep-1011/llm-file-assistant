@@ -1,0 +1,26 @@
+Manish Iyer
+Java Developer
+Email: manish.iyer@example.com | Phone: +91-90000-10090 | Location: Gurugram
+
+SUMMARY
+Java Developer with 8 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Kafka, Redis, Docker
+
+EXPERIENCE
+Senior Java Developer | Orbitware | 2024 - Present
+- Developed Spring Boot microservices handling 9M transactions per day
+- Introduced Kafka event streaming between 5 payment services
+Java Developer | Vertex Cloud | 2021 - 2024
+- Introduced Kafka event streaming between 11 payment services
+- Wrote JUnit and integration tests raising coverage to 31%
+Java Developer | Sparrow Fintech | 2018 - 2021
+- Wrote JUnit and integration tests raising coverage to 25%
+- Developed Spring Boot microservices handling 9M transactions per day
+
+EDUCATION
+B.Tech in Computer Science | BITS Pilani | 2018
+
+PROJECTS
+- Developed Spring Boot microservices handling 2M transactions per day (personal project)

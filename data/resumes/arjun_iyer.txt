@@ -1,23 +1,23 @@
 Arjun Iyer
-Frontend Engineer
+Backend Engineer
 Email: arjun.iyer@example.com | Phone: +91-90000-10008 | Location: Chennai
 
 SUMMARY
-Frontend Engineer with 3 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
+Backend Engineer with 4 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
 
 SKILLS
-JavaScript, TypeScript, React, Redux, HTML, CSS, Storybook, Next.js, Jest
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, Kubernetes, Celery, AWS
 
 EXPERIENCE
-Frontend Engineer | Orbitware | 2024 - Present
-- Built a React and TypeScript design system used by 6 product teams
-- Improved Lighthouse performance score by 57% through code splitting
-Frontend Engineer | Lumen Data | 2023 - 2024
-- Shipped server-side rendering with Next.js for 8M monthly users
-- Built a React and TypeScript design system used by 13 product teams
+Backend Engineer | Orbitware | 2024 - Present
+- Designed REST APIs serving 2M requests/day with FastAPI and PostgreSQL
+- Cut p95 latency by 57% by adding Redis caching and query optimisation
+Backend Engineer | Lumen Data | 2022 - 2024
+- Owned CI/CD with GitHub Actions and Docker for 6 microservices
+- Designed REST APIs serving 2M requests/day with FastAPI and PostgreSQL
 
 EDUCATION
-B.Sc in Statistics | Delhi Technological University | 2022
+B.Sc in Statistics | Delhi Technological University | 2021
 
 PROJECTS
-- Built a React and TypeScript design system used by 4 product teams (personal project)
+- Designed REST APIs serving 2M requests/day with FastAPI and PostgreSQL (personal project)

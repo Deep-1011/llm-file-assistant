@@ -1,0 +1,23 @@
+Karan Kapoor
+Machine Learning Engineer
+Email: karan.kapoor@example.com | Phone: +91-90000-10042 | Location: Mumbai
+
+SUMMARY
+Machine Learning Engineer with 4 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, MLflow, Hugging Face, LLMs
+
+EXPERIENCE
+Machine Learning Engineer | Lumen Data | 2023 - Present
+- Trained and deployed NLP models with PyTorch and Hugging Face for 2M documents
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+Machine Learning Engineer | Cedar Analytics | 2022 - 2023
+- Trained and deployed NLP models with PyTorch and Hugging Face for 1M documents
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+
+EDUCATION
+M.Tech in Computer Science | National Institute of Technology, Trichy | 2021
+
+PROJECTS
+- Built an LLM-based retrieval pipeline with LangChain and a vector database (personal project)

@@ -1,20 +1,20 @@
 Manish Sharma
-Data Engineer
-Email: manish.sharma@example.com | Phone: +91-90000-10018 | Location: Mumbai
+Frontend Engineer
+Email: manish.sharma@example.com | Phone: +91-90000-10018 | Location: Chennai
 
 SUMMARY
-Data Engineer with 1 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+Frontend Engineer with 2 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
 
 SKILLS
-Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, BigQuery, Kafka, dbt
+JavaScript, TypeScript, React, Redux, HTML, CSS, Tailwind CSS, Webpack, Storybook
 
 EXPERIENCE
-Data Engineer | Sparrow Fintech | 2025 - Present
-- Orchestrated 10 Airflow DAGs feeding a Snowflake warehouse
-- Streamed clickstream events through Kafka into BigQuery
+Frontend Engineer | Nimbus Labs | 2024 - Present
+- Improved Lighthouse performance score by 29% through code splitting
+- Migrated a legacy jQuery app to React with Redux Toolkit
 
 EDUCATION
-B.E. in Information Technology | IIIT Hyderabad | 2024
+MCA | BITS Pilani | 2024
 
 PROJECTS
-- Built Spark ETL pipelines processing 2 TB of data daily (personal project)
+- Built a React and TypeScript design system used by 4 product teams (personal project)

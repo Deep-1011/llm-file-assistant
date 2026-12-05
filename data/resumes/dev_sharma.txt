@@ -1,0 +1,23 @@
+Dev Sharma
+DevOps Engineer
+Email: dev.sharma@example.com | Phone: +91-90000-10082 | Location: Gurugram
+
+SUMMARY
+DevOps Engineer with 5 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Grafana, Jenkins, Ansible
+
+EXPERIENCE
+Senior DevOps Engineer | Kite Commerce | 2024 - Present
+- Built Prometheus and Grafana monitoring with on-call alerting
+- Cut deployment time by 24% with Jenkins and GitHub Actions pipelines
+DevOps Engineer | Orbitware | 2021 - 2024
+- Automated server provisioning with Ansible across 900 Linux hosts
+- Built Prometheus and Grafana monitoring with on-call alerting
+
+EDUCATION
+B.Sc in Statistics | Manipal Institute of Technology | 2021
+
+PROJECTS
+- Built Prometheus and Grafana monitoring with on-call alerting (personal project)

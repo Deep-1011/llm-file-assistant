@@ -1,26 +1,32 @@
 Yash Malhotra
-DevOps Engineer
-Email: yash.malhotra@example.com | Phone: +91-90000-10028 | Location: Hyderabad
+Frontend Engineer
+Email: yash.malhotra@example.com | Phone: +91-90000-10028 | Location: Pune
 
 SUMMARY
-DevOps Engineer with 6 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+Frontend Engineer with 10 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
 
 SKILLS
-AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Helm, Prometheus, Grafana
+JavaScript, TypeScript, React, Redux, HTML, CSS, Storybook, Jest, Tailwind CSS
 
 EXPERIENCE
-Senior DevOps Engineer | Vertex Cloud | 2024 - Present
-- Cut deployment time by 46% with Jenkins and GitHub Actions pipelines
-- Built Prometheus and Grafana monitoring with on-call alerting
-DevOps Engineer | Kite Commerce | 2021 - 2024
-- Migrated 9 services to Kubernetes on AWS EKS using Helm and Terraform
-- Automated server provisioning with Ansible across 400 Linux hosts
-DevOps Engineer | Vertex Cloud | 2020 - 2021
-- Automated server provisioning with Ansible across 900 Linux hosts
-- Built Prometheus and Grafana monitoring with on-call alerting
+Senior Frontend Engineer | Quantix Systems | 2024 - Present
+- Improved Lighthouse performance score by 45% through code splitting
+- Built a React and TypeScript design system used by 7 product teams
+Frontend Engineer | BluePeak Tech | 2022 - 2024
+- Migrated a legacy jQuery app to React with Redux Toolkit
+- Built a React and TypeScript design system used by 11 product teams
+Frontend Engineer | Vertex Cloud | 2019 - 2022
+- Built a React and TypeScript design system used by 14 product teams
+- Shipped server-side rendering with Next.js for 3M monthly users
+Frontend Engineer | Nimbus Labs | 2017 - 2019
+- Built a React and TypeScript design system used by 10 product teams
+- Migrated a legacy jQuery app to React with Redux Toolkit
+Frontend Engineer | Nimbus Labs | 2016 - 2017
+- Shipped server-side rendering with Next.js for 2M monthly users
+- Built a React and TypeScript design system used by 13 product teams
 
 EDUCATION
-M.Tech in Computer Science | Pune Institute of Computer Technology | 2019
+MCA | VIT Vellore | 2016
 
 PROJECTS
-- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform (personal project)
+- Built a React and TypeScript design system used by 4 product teams (personal project)

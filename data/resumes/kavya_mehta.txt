@@ -1,0 +1,20 @@
+Kavya Mehta
+Machine Learning Engineer
+Email: kavya.mehta@example.com | Phone: +91-90000-10047 | Location: Chennai
+
+SUMMARY
+Machine Learning Engineer with 3 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, Hugging Face, Docker, AWS SageMaker
+
+EXPERIENCE
+Machine Learning Engineer | Sparrow Fintech | 2023 - Present
+- Set up MLflow experiment tracking and model registry for 15 data scientists
+- Improved fraud model recall by 56% using gradient boosting and feature engineering
+
+EDUCATION
+B.Sc in Statistics | Pune Institute of Computer Technology | 2023
+
+PROJECTS
+- Set up MLflow experiment tracking and model registry for 4 data scientists (personal project)

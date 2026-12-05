@@ -1,20 +1,26 @@
 Mohit Joshi
-Java Developer
-Email: mohit.joshi@example.com | Phone: +91-90000-10032 | Location: Hyderabad
+Frontend Engineer
+Email: mohit.joshi@example.com | Phone: +91-90000-10032 | Location: Gurugram
 
 SUMMARY
-Java Developer with 3 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+Frontend Engineer with 6 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
 
 SKILLS
-Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, Docker, Kafka, JUnit
+JavaScript, TypeScript, React, Redux, HTML, CSS, GraphQL, Tailwind CSS, Webpack
 
 EXPERIENCE
-Java Developer | Quantix Systems | 2023 - Present
-- Wrote JUnit and integration tests raising coverage to 29%
-- Introduced Kafka event streaming between 10 payment services
+Senior Frontend Engineer | Sparrow Fintech | 2024 - Present
+- Built a React and TypeScript design system used by 7 product teams
+- Shipped server-side rendering with Next.js for 1M monthly users
+Frontend Engineer | Lumen Data | 2021 - 2024
+- Migrated a legacy jQuery app to React with Redux Toolkit
+- Built a React and TypeScript design system used by 8 product teams
+Frontend Engineer | Cedar Analytics | 2020 - 2021
+- Migrated a legacy jQuery app to React with Redux Toolkit
+- Shipped server-side rendering with Next.js for 7M monthly users
 
 EDUCATION
-MCA | IIIT Hyderabad | 2023
+B.Tech in Computer Science | Delhi Technological University | 2019
 
 PROJECTS
-- Introduced Kafka event streaming between 4 payment services (personal project)
+- Built a React and TypeScript design system used by 4 product teams (personal project)

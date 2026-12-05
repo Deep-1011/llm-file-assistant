@@ -1,0 +1,20 @@
+Nisha Nair
+Java Developer
+Email: nisha.nair@example.com | Phone: +91-90000-10085 | Location: Gurugram
+
+SUMMARY
+Java Developer with 1 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, AWS, Docker, Kafka
+
+EXPERIENCE
+Java Developer | Nimbus Labs | 2025 - Present
+- Wrote JUnit and integration tests raising coverage to 30%
+- Improved MySQL query performance by 21% with indexing and Hibernate tuning
+
+EDUCATION
+B.Tech in Computer Science | Pune Institute of Computer Technology | 2024
+
+PROJECTS
+- Developed Spring Boot microservices handling 2M transactions per day (personal project)

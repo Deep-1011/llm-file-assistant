@@ -1,78 +1,69 @@
-# RAG Based Profile Matching
+# Agentic Profile Matching
 
-Milestone 2 of the Backend AI track. Resumes are loaded with the Milestone 1 file system tools (`fs_tools.py`),
-split into section-aware chunks, embedded, and stored in ChromaDB. A job matcher then finds the best candidates for a job description
-with hybrid search (semantic + keyword), must-have filtering, 0 to 100 scoring, and a reason for every match.
+Milestone 3 of the Backend AI track. A LangGraph agent that understands a job description, searches resumes with the
+Milestone 2 RAG pipeline, ranks candidates, writes a report, and then keeps talking with the recruiter. The recruiter
+can refine requirements, compare candidates, ask why someone ranked higher, get interview questions, and run a
+three-round screening.
+
+This branch builds on `rag-profile-matching`: `fs_tools.py` (Milestone 1), `resume_rag.py` and `job_matcher.py` (Milestone 2) are reused as tools.
 
 ## Setup
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env                       # GROQ_API_KEY is optional
-python scripts/generate_dataset.py         # 36 resumes + 6 job descriptions (already committed)
-python resume_rag.py --reset               # build the vector index
-python job_matcher.py data/job_descriptions/jd_senior_python_backend.txt
-python evaluate.py                         # metrics
-pytest -q                                  # tests
+cp .env.example .env                 # optional GROQ_API_KEY for LLM-written answers
+python scripts/generate_dataset.py   # 102 resumes, 6 job descriptions (already committed)
+python resume_rag.py --reset         # build the vector index
+python chat.py                       # chat, or: python chat.py data/job_descriptions/jd_react_frontend.txt
+pytest -q                            # 14 tests, including 7 conversation flows
 ```
 
-The first run downloads the all-MiniLM-L6-v2 embedding model (about 80 MB). No API key is needed for embeddings.
+Everything works without an API key: intent detection, comparisons, questions and decisions fall back to rules.
+With `GROQ_API_KEY`, the agent uses the LLM to refine requirement extraction, write comparisons and assessments, generate interview questions, and classify messages the rules don't recognise.
 
-## Part A: RAG system (`resume_rag.py`)
+## Part A: Agent architecture (`matching_agent.py`)
 
-| Step | How |
+```
+START → parse_jd → extract_requirements → search_resumes → rank_candidates → generate_report → human_feedback ⟲ → END
+```
+
+`human_feedback` pauses the graph with LangGraph's `interrupt()`. Each user message resumes it, and the message is classified
+into a route: refine (back to `extract_requirements`), new search (back to `parse_jd`), `compare`, `explain`, `questions`,
+`screen`, `details`, `help`, or exit. Conversation state is kept per thread by an `InMemorySaver` checkpointer.
+See [docs/state_machine.md](docs/state_machine.md) for the full diagram and the state fields.
+
+**State:** conversation history, the current query, requirements (must-have vs nice-to-have, minimum years, hard filters),
+the ranked shortlist with reasoning, the previous ranking, ranking changes, the latest report, and screening results.
+
+**Tools** (`agent_tools.py`):
+
+| Tool | Source |
 |---|---|
-| Load | `list_files` + `read_file` from Milestone 1 (supports .txt, .pdf, .docx) |
-| Chunk | Splits on section headings (Summary, Skills, Experience, Education, Projects...). Long sections are split on job boundaries so one job stays in one chunk. Each chunk is prefixed with its section name |
-| Embed | Hugging Face `all-MiniLM-L6-v2` (384-d), run locally through ChromaDB's ONNX runtime |
-| Store | Persistent ChromaDB collection with cosine distance |
-| Metadata | Name, title, skills, experience years, education, section and resume path, stored with every chunk for filtering. Rule-based, and refined by Groq when `GROQ_API_KEY` is set |
+| `read_file`, `list_files`, `search_in_file`, `write_file` | Milestone 1 |
+| `rag_search` | Milestone 2 hybrid search |
+| `extract_requirements(jd)` | Must-have vs nice-to-have skills and minimum years |
+| `compare_candidates(candidates)` | Head-to-head table and recommendation |
+| `generate_interview_questions(candidate)` | Questions on their skills, a claim from their resume, and their gaps |
+| `deep_analysis`, `hire_decision` | Screening rounds 2 and 3 |
 
-## Part B: Job matcher (`job_matcher.py`)
+## Part B: Interactive features
 
-1. **Parse the JD:** required skills, nice-to-have skills, and must-haves like "5+ years Python".
-2. **Semantic search:** embed the JD and retrieve the closest chunks. A candidate's semantic score combines their best chunk with their top two chunks.
-3. **Keyword search:** coverage of required and nice-to-have skills in each candidate's metadata.
-4. **Score:** `100 × (0.5 × semantic + 0.35 × required coverage + 0.15 × nice coverage)`. Candidates who miss a must-have are dropped, or with `--no-filter` kept with a 40% penalty.
-5. **Explain:** matched and missing skills, years against the requirement, and which sections matched. `--llm` asks Groq for a written explanation instead.
+- **Natural language:** "Find me candidates with React and 3+ years experience", "Compare the top 3 matches side by side", "Why did Aarav rank higher than Priya?"
+- **Iterative refinement:** "also require Kafka", "make it 7+ years", "drop Redis", "nice to have AWS". Skills you add become hard filters. The agent re-ranks and lists what changed, for example "Kavya Gupta dropped out (missing Kafka)" or "Vikram Patel dropped out (only 6 years against 7+)".
 
-Output (`top_matches` holds up to K = 10 candidates):
+## Part C: Advanced capabilities
 
-```json
-{
-  "job_description": "...",
-  "top_matches": [
-    {
-      "candidate_name": "Vikram Patel",
-      "resume_path": "data/resumes/vikram_patel.txt",
-      "match_score": 95,
-      "matched_skills": ["Django", "Docker", "FastAPI", "PostgreSQL", "Python", "Redis", "Celery", "Kafka"],
-      "relevant_excerpts": ["SUMMARY: Backend Engineer with 6 years of experience..."],
-      "reasoning": "Vikram Patel: Has 6 of 6 required skills (...), 6 years of experience against 5+ required, strongest matches in Summary, Skills, Experience."
-    }
-  ]
-}
-```
+- **Multi-round screening** ("screen them"): round 1 takes the top 10 of all 102 resumes, round 2 analyses each in depth (strengths, gaps, quantified achievements), and round 3 gives HIRE / BORDERLINE / NO HIRE.
+- **Explainability:** "details on #2" shows strengths, gaps and a decision. Borderline candidates get improvement suggestions, such as verifying a missing skill in a technical round. Reports are saved to `reports/`.
 
-## Dataset
+## Test scenarios
 
-`scripts/generate_dataset.py` writes 36 fictional resumes across six roles (Python backend, React frontend, ML, data engineering,
-DevOps, Java), each at 1 to 8 years of experience, plus 6 job descriptions. `data/ground_truth.json` lists the relevant
-(same role) and qualified (same role and enough years) resumes for each job.
-
-## Results
-
-From `python evaluate.py` and [`notebooks/rag_experiments.ipynb`](notebooks/rag_experiments.ipynb), averaged over 6 job descriptions:
-
-| Mode | Precision@5 | Recall@5 | MRR | Latency |
-|---|---|---|---|---|
-| Semantic only | 0.87 | 0.72 | 1.00 | ~240 ms |
-| **Hybrid** | **0.97** | **0.81** | **1.00** | ~250 ms |
-| Hybrid + must-have filter (P@3 vs qualified) | 1.00 | 0.81 | 1.00 | ~250 ms |
-
-Recall@5 can reach at most 0.83, because each role has 6 relevant resumes. The notebook explains where hybrid search helps.
+`tests/test_agent.py` runs 7 conversation flows: natural-language search, comparing the top 3, explaining a ranking,
+refining and re-ranking, interview questions with details, multi-round screening, and switching searches then exiting.
+[docs/conversation_flows.md](docs/conversation_flows.md) has 5 full recorded transcripts.
 
 ## Demo video
 
-Record a 3 to 4 minute walkthrough. Suggested flow: index the resumes, run one JD, show the JSON output, then show the notebook metrics.
+Record a 5 to 6 minute walkthrough. Suggested flow: start `chat.py` with the Python JD, compare the top 3, ask why #1 beat #5,
+add Kafka, raise the years, run the screening, and open `docs/state_machine.md` to show the graph.

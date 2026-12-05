@@ -1,0 +1,26 @@
+Aarav Iyer
+DevOps Engineer
+Email: aarav.iyer@example.com | Phone: +91-90000-10072 | Location: Gurugram
+
+SUMMARY
+DevOps Engineer with 6 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Ansible, Jenkins, Grafana
+
+EXPERIENCE
+Senior DevOps Engineer | Helix Softworks | 2024 - Present
+- Migrated 12 services to Kubernetes on AWS EKS using Helm and Terraform
+- Automated server provisioning with Ansible across 700 Linux hosts
+DevOps Engineer | Nimbus Labs | 2021 - 2024
+- Cut deployment time by 47% with Jenkins and GitHub Actions pipelines
+- Migrated 10 services to Kubernetes on AWS EKS using Helm and Terraform
+DevOps Engineer | Cedar Analytics | 2020 - 2021
+- Automated server provisioning with Ansible across 800 Linux hosts
+- Built Prometheus and Grafana monitoring with on-call alerting
+
+EDUCATION
+B.Sc in Statistics | VIT Vellore | 2019
+
+PROJECTS
+- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform (personal project)

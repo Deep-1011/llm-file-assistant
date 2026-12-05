@@ -1,20 +1,23 @@
 Aditya Joshi
-Machine Learning Engineer
-Email: aditya.joshi@example.com | Phone: +91-90000-10014 | Location: Chennai
+Backend Engineer
+Email: aditya.joshi@example.com | Phone: +91-90000-10014 | Location: Hyderabad
 
 SUMMARY
-Machine Learning Engineer with 3 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+Backend Engineer with 5 years of experience. Skilled in Python, Django, FastAPI, PostgreSQL.
 
 SKILLS
-Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, AWS SageMaker, MLflow, LangChain
+Python, Django, FastAPI, PostgreSQL, REST APIs, Redis, Docker, pytest, AWS, Kubernetes
 
 EXPERIENCE
-Machine Learning Engineer | Helix Softworks | 2023 - Present
-- Set up MLflow experiment tracking and model registry for 4 data scientists
-- Improved fraud model recall by 49% using gradient boosting and feature engineering
+Senior Backend Engineer | Orbitware | 2024 - Present
+- Cut p95 latency by 26% by adding Redis caching and query optimisation
+- Owned CI/CD with GitHub Actions and Docker for 15 microservices
+Backend Engineer | Vertex Cloud | 2021 - 2024
+- Cut p95 latency by 39% by adding Redis caching and query optimisation
+- Built asynchronous job pipelines with Celery and RabbitMQ
 
 EDUCATION
-B.E. in Information Technology | National Institute of Technology, Trichy | 2023
+B.E. in Information Technology | Pune Institute of Computer Technology | 2020
 
 PROJECTS
-- Improved fraud model recall by 30% using gradient boosting and feature engineering (personal project)
+- Designed REST APIs serving 2M requests/day with FastAPI and PostgreSQL (personal project)

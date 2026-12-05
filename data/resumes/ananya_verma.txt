@@ -1,0 +1,23 @@
+Ananya Verma
+DevOps Engineer
+Email: ananya.verma@example.com | Phone: +91-90000-10077 | Location: Mumbai
+
+SUMMARY
+DevOps Engineer with 4 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Helm, Grafana, Ansible
+
+EXPERIENCE
+DevOps Engineer | Cedar Analytics | 2023 - Present
+- Automated server provisioning with Ansible across 300 Linux hosts
+- Cut deployment time by 49% with Jenkins and GitHub Actions pipelines
+DevOps Engineer | Cedar Analytics | 2022 - 2023
+- Cut deployment time by 50% with Jenkins and GitHub Actions pipelines
+- Migrated 15 services to Kubernetes on AWS EKS using Helm and Terraform
+
+EDUCATION
+B.Sc in Statistics | VIT Vellore | 2022
+
+PROJECTS
+- Automated server provisioning with Ansible across 200 Linux hosts (personal project)

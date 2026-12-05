@@ -1,0 +1,20 @@
+Neha Chopra
+Java Developer
+Email: neha.chopra@example.com | Phone: +91-90000-10097 | Location: Gurugram
+
+SUMMARY
+Java Developer with 2 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, JUnit, Docker, Kafka
+
+EXPERIENCE
+Java Developer | Orbitware | 2024 - Present
+- Wrote JUnit and integration tests raising coverage to 34%
+- Introduced Kafka event streaming between 7 payment services
+
+EDUCATION
+MCA | Pune Institute of Computer Technology | 2023
+
+PROJECTS
+- Wrote JUnit and integration tests raising coverage to 30% (personal project)

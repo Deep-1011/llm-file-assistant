@@ -1,0 +1,26 @@
+Simran Menon
+Java Developer
+Email: simran.menon@example.com | Phone: +91-90000-10099 | Location: Gurugram
+
+SUMMARY
+Java Developer with 5 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, AWS, JUnit, Kubernetes
+
+EXPERIENCE
+Senior Java Developer | Vertex Cloud | 2024 - Present
+- Introduced Kafka event streaming between 13 payment services
+- Improved MySQL query performance by 16% with indexing and Hibernate tuning
+Java Developer | Cedar Analytics | 2022 - 2024
+- Wrote JUnit and integration tests raising coverage to 41%
+- Introduced Kafka event streaming between 13 payment services
+Java Developer | Kite Commerce | 2021 - 2022
+- Improved MySQL query performance by 60% with indexing and Hibernate tuning
+- Wrote JUnit and integration tests raising coverage to 19%
+
+EDUCATION
+B.Sc in Statistics | Manipal Institute of Technology | 2020
+
+PROJECTS
+- Wrote JUnit and integration tests raising coverage to 30% (personal project)

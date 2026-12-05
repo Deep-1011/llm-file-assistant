@@ -1,20 +1,23 @@
 Neha Das
-DevOps Engineer
-Email: neha.das@example.com | Phone: +91-90000-10025 | Location: Mumbai
+Frontend Engineer
+Email: neha.das@example.com | Phone: +91-90000-10025 | Location: Gurugram
 
 SUMMARY
-DevOps Engineer with 2 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+Frontend Engineer with 4 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
 
 SKILLS
-AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Grafana, Ansible, Prometheus
+JavaScript, TypeScript, React, Redux, HTML, CSS, Webpack, Next.js, Tailwind CSS
 
 EXPERIENCE
-DevOps Engineer | Orbitware | 2024 - Present
-- Built Prometheus and Grafana monitoring with on-call alerting
-- Automated server provisioning with Ansible across 400 Linux hosts
+Frontend Engineer | Quantix Systems | 2023 - Present
+- Migrated a legacy jQuery app to React with Redux Toolkit
+- Built a React and TypeScript design system used by 10 product teams
+Frontend Engineer | Sparrow Fintech | 2022 - 2023
+- Migrated a legacy jQuery app to React with Redux Toolkit
+- Shipped server-side rendering with Next.js for 7M monthly users
 
 EDUCATION
-M.Tech in Computer Science | BITS Pilani | 2024
+MCA | BITS Pilani | 2021
 
 PROJECTS
-- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform (personal project)
+- Shipped server-side rendering with Next.js for 2M monthly users (personal project)

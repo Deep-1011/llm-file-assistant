@@ -1,0 +1,20 @@
+Dev Pillai
+Machine Learning Engineer
+Email: dev.pillai@example.com | Phone: +91-90000-10046 | Location: Bengaluru
+
+SUMMARY
+Machine Learning Engineer with 2 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, AWS SageMaker, TensorFlow, LLMs
+
+EXPERIENCE
+Machine Learning Engineer | Helix Softworks | 2024 - Present
+- Set up MLflow experiment tracking and model registry for 14 data scientists
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+
+EDUCATION
+B.E. in Information Technology | VIT Vellore | 2024
+
+PROJECTS
+- Improved fraud model recall by 30% using gradient boosting and feature engineering (personal project)

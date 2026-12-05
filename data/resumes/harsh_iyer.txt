@@ -1,20 +1,23 @@
 Harsh Iyer
-DevOps Engineer
+Frontend Engineer
 Email: harsh.iyer@example.com | Phone: +91-90000-10026 | Location: Hyderabad
 
 SUMMARY
-DevOps Engineer with 3 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+Frontend Engineer with 4 years of experience. Skilled in JavaScript, TypeScript, React, Redux.
 
 SKILLS
-AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Helm, Prometheus, Ansible
+JavaScript, TypeScript, React, Redux, HTML, CSS, GraphQL, Storybook, Tailwind CSS
 
 EXPERIENCE
-DevOps Engineer | Quantix Systems | 2023 - Present
-- Built Prometheus and Grafana monitoring with on-call alerting
-- Migrated 10 services to Kubernetes on AWS EKS using Helm and Terraform
+Frontend Engineer | Lumen Data | 2023 - Present
+- Improved Lighthouse performance score by 43% through code splitting
+- Built a React and TypeScript design system used by 12 product teams
+Frontend Engineer | Cedar Analytics | 2022 - 2023
+- Built a React and TypeScript design system used by 10 product teams
+- Improved Lighthouse performance score by 37% through code splitting
 
 EDUCATION
-B.Sc in Statistics | IIIT Hyderabad | 2022
+MCA | IIIT Hyderabad | 2021
 
 PROJECTS
-- Cut deployment time by 30% with Jenkins and GitHub Actions pipelines (personal project)
+- Migrated a legacy jQuery app to React with Redux Toolkit (personal project)

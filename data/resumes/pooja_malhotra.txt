@@ -1,0 +1,20 @@
+Pooja Malhotra
+Data Engineer
+Email: pooja.malhotra@example.com | Phone: +91-90000-10051 | Location: Bengaluru
+
+SUMMARY
+Data Engineer with 1 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, Snowflake, dbt, BigQuery
+
+EXPERIENCE
+Data Engineer | Orbitware | 2025 - Present
+- Built Spark ETL pipelines processing 8 TB of data daily
+- Streamed clickstream events through Kafka into BigQuery
+
+EDUCATION
+B.Sc in Statistics | BITS Pilani | 2024
+
+PROJECTS
+- Built Spark ETL pipelines processing 2 TB of data daily (personal project)

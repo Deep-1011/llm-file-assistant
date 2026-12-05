@@ -1,0 +1,26 @@
+Rohan Chopra
+Machine Learning Engineer
+Email: rohan.chopra@example.com | Phone: +91-90000-10038 | Location: Gurugram
+
+SUMMARY
+Machine Learning Engineer with 6 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, Docker, TensorFlow, LangChain
+
+EXPERIENCE
+Senior Machine Learning Engineer | Cedar Analytics | 2023 - Present
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+- Improved fraud model recall by 43% using gradient boosting and feature engineering
+Machine Learning Engineer | Orbitware | 2021 - 2023
+- Trained and deployed NLP models with PyTorch and Hugging Face for 1M documents
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+Machine Learning Engineer | Orbitware | 2020 - 2021
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+- Trained and deployed NLP models with PyTorch and Hugging Face for 7M documents
+
+EDUCATION
+B.E. in Information Technology | Pune Institute of Computer Technology | 2019
+
+PROJECTS
+- Set up MLflow experiment tracking and model registry for 4 data scientists (personal project)

@@ -1,0 +1,20 @@
+Aditya Patel
+Java Developer
+Email: aditya.patel@example.com | Phone: +91-90000-10086 | Location: Hyderabad
+
+SUMMARY
+Java Developer with 2 years of experience. Skilled in Java, Spring Boot, Microservices, MySQL.
+
+SKILLS
+Java, Spring Boot, Microservices, MySQL, REST APIs, Hibernate, JUnit, Kubernetes, Docker
+
+EXPERIENCE
+Java Developer | Helix Softworks | 2024 - Present
+- Developed Spring Boot microservices handling 9M transactions per day
+- Wrote JUnit and integration tests raising coverage to 51%
+
+EDUCATION
+B.E. in Information Technology | IIIT Hyderabad | 2024
+
+PROJECTS
+- Introduced Kafka event streaming between 4 payment services (personal project)

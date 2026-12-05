@@ -1,0 +1,26 @@
+Nikhil Chopra
+Data Engineer
+Email: nikhil.chopra@example.com | Phone: +91-90000-10056 | Location: Mumbai
+
+SUMMARY
+Data Engineer with 8 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, dbt, Hadoop, BigQuery
+
+EXPERIENCE
+Senior Data Engineer | Quantix Systems | 2023 - Present
+- Streamed clickstream events through Kafka into BigQuery
+- Orchestrated 8 Airflow DAGs feeding a Snowflake warehouse
+Data Engineer | Lumen Data | 2020 - 2023
+- Reduced pipeline cost by 36% by moving batch jobs to incremental dbt models
+- Orchestrated 7 Airflow DAGs feeding a Snowflake warehouse
+Data Engineer | Sparrow Fintech | 2018 - 2020
+- Built Spark ETL pipelines processing 9 TB of data daily
+- Orchestrated 13 Airflow DAGs feeding a Snowflake warehouse
+
+EDUCATION
+B.Sc in Statistics | Manipal Institute of Technology | 2018
+
+PROJECTS
+- Reduced pipeline cost by 30% by moving batch jobs to incremental dbt models (personal project)

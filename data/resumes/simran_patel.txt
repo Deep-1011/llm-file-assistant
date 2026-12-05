@@ -1,0 +1,20 @@
+Simran Patel
+Data Engineer
+Email: simran.patel@example.com | Phone: +91-90000-10063 | Location: Hyderabad
+
+SUMMARY
+Data Engineer with 2 years of experience. Skilled in Python, SQL, Apache Spark, Airflow.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, ETL, Data Warehousing, Hadoop, AWS, Snowflake
+
+EXPERIENCE
+Data Engineer | Orbitware | 2024 - Present
+- Built Spark ETL pipelines processing 8 TB of data daily
+- Reduced pipeline cost by 17% by moving batch jobs to incremental dbt models
+
+EDUCATION
+M.Tech in Computer Science | Manipal Institute of Technology | 2024
+
+PROJECTS
+- Streamed clickstream events through Kafka into BigQuery (personal project)

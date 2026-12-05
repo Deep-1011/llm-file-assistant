@@ -1,0 +1,26 @@
+Nisha Iyer
+Machine Learning Engineer
+Email: nisha.iyer@example.com | Phone: +91-90000-10049 | Location: Pune
+
+SUMMARY
+Machine Learning Engineer with 6 years of experience. Skilled in Python, Machine Learning, PyTorch, scikit-learn.
+
+SKILLS
+Python, Machine Learning, PyTorch, scikit-learn, Pandas, NLP, LLMs, AWS SageMaker, Hugging Face
+
+EXPERIENCE
+Senior Machine Learning Engineer | Vertex Cloud | 2024 - Present
+- Improved fraud model recall by 37% using gradient boosting and feature engineering
+- Set up MLflow experiment tracking and model registry for 5 data scientists
+Machine Learning Engineer | Lumen Data | 2022 - 2024
+- Trained and deployed NLP models with PyTorch and Hugging Face for 9M documents
+- Built an LLM-based retrieval pipeline with LangChain and a vector database
+Machine Learning Engineer | Nimbus Labs | 2020 - 2022
+- Improved fraud model recall by 32% using gradient boosting and feature engineering
+- Trained and deployed NLP models with PyTorch and Hugging Face for 5M documents
+
+EDUCATION
+MCA | IIIT Hyderabad | 2020
+
+PROJECTS
+- Set up MLflow experiment tracking and model registry for 4 data scientists (personal project)

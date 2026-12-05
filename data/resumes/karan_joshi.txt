@@ -1,0 +1,26 @@
+Karan Joshi
+DevOps Engineer
+Email: karan.joshi@example.com | Phone: +91-90000-10078 | Location: Mumbai
+
+SUMMARY
+DevOps Engineer with 7 years of experience. Skilled in AWS, Kubernetes, Docker, Terraform.
+
+SKILLS
+AWS, Kubernetes, Docker, Terraform, CI/CD, Linux, Ansible, Helm, Python
+
+EXPERIENCE
+Senior DevOps Engineer | Nimbus Labs | 2023 - Present
+- Migrated 9 services to Kubernetes on AWS EKS using Helm and Terraform
+- Built Prometheus and Grafana monitoring with on-call alerting
+DevOps Engineer | Sparrow Fintech | 2020 - 2023
+- Migrated 7 services to Kubernetes on AWS EKS using Helm and Terraform
+- Cut deployment time by 28% with Jenkins and GitHub Actions pipelines
+DevOps Engineer | Sparrow Fintech | 2019 - 2020
+- Built Prometheus and Grafana monitoring with on-call alerting
+- Migrated 3 services to Kubernetes on AWS EKS using Helm and Terraform
+
+EDUCATION
+B.E. in Information Technology | National Institute of Technology, Trichy | 2019
+
+PROJECTS
+- Migrated 4 services to Kubernetes on AWS EKS using Helm and Terraform (personal project)
